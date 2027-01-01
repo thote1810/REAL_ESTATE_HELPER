@@ -1,0 +1,654 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface-variant": "#494454", "secondary-fixed": "#e7deff", "outline-variant": "#cac3d7", "primary": "#663ad7", "surface-container": "#eceef0", "surface-bright": "#f7f9fb", "surface-container-low": "#f2f4f6", "on-error-container": "#93000a", "on-secondary-fixed": "#1f005f", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#cdbdff", "primary-fixed-dim": "#cdbdff", "on-primary-fixed-variant": "#501ac1", "on-primary-container": "#fffcff", "surface-variant": "#e0e3e5", "surface": "#f7f9fb", "inverse-surface": "#2d3133", "error-container": "#ffdad6", "tertiary-fixed-dim": "#ffb95f", "tertiary-container": "#a46800", "on-tertiary": "#ffffff", "on-secondary-container": "#fffbff", "on-tertiary-fixed": "#2a1700", "secondary-container": "#7d57f1", "error": "#ba1a1a", "on-primary": "#ffffff", "outline": "#7a7486", "tertiary": "#835200", "on-secondary": "#ffffff", "on-error": "#ffffff", "tertiary-fixed": "#ffddb8", "on-tertiary-container": "#fffdff", "secondary": "#643ad7", "primary-container": "#7f57f1", "surface-container-highest": "#e0e3e5", "background": "#f7f9fb", "on-tertiary-fixed-variant": "#653e00", "on-secondary-fixed-variant": "#4e1bc1", "surface-dim": "#d8dadc", "surface-container-high": "#e6e8ea", "inverse-on-surface": "#eff1f3", "on-primary-fixed": "#20005e", "surface-tint": "#683dd9", "on-background": "#191c1e", "on-surface": "#191c1e", "primary-fixed": "#e8ddff", "inverse-primary": "#cdbdff" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "margin": "2rem", "space-md": "1rem", "gutter-mobile": "1rem", "gutter": "1.5rem", "space-lg": "1.5rem", "space-xl": "2.5rem", "margin-mobile": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem" }, fontFamily: { "label-md": ["Inter"], "headline-xl": ["Inter"], "body-md": ["Inter"], "body-sm": ["Inter"], "headline-md": ["Inter"], "display-hero-mobile": ["Inter"], "display-hero": ["Inter"], "label-caps": ["Inter"], "headline-sm": ["Inter"], "body-lg": ["Inter"], "headline-xl-mobile": ["Inter"], "label-sm": ["Inter"], "headline-lg": ["Inter"] }, fontSize: { "label-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "600" }], "headline-xl": ["40px", { lineHeight: "48px", letterSpacing: "-0.025em", fontWeight: "700" }], "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }], "body-sm": ["12px", { lineHeight: "16px", letterSpacing: "0em", fontWeight: "400" }], "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "-0.015em", fontWeight: "600" }], "display-hero-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.025em", fontWeight: "800" }], "display-hero": ["56px", { lineHeight: "64px", letterSpacing: "-0.03em", fontWeight: "800" }], "label-caps": ["11px", { lineHeight: "16px", letterSpacing: "0.08em", fontWeight: "700" }], "headline-sm": ["18px", { lineHeight: "24px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" }], "headline-xl-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }], "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 h-20 bg-surface-container-lowest/90 backdrop-blur-md border-b border-surface-variant"><div class="w-full h-20 px-8 flex items-center justify-between"><div class="flex items-center gap-10"><nav class="hidden md:flex items-center gap-2" data-active-classes="bg-primary-fixed text-on-primary-fixed font-semibold rounded-full"><a class="px-4 py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-full font-label-md text-label-md" data-path="for-sale" href="#">For Sale</a><a aria-current="page" class="px-4 py-2 transition-colors bg-primary-fixed text-on-primary-fixed font-semibold rounded-full" data-path="for-rent" href="#">For Rent</a><div class="flex items-center gap-1.5 px-4 py-2 text-outline cursor-not-allowed font-label-md text-label-md"><span>Agent Finder</span><span class="bg-tertiary-fixed text-on-tertiary-fixed px-2 py-0.5 rounded-full font-label-caps text-label-caps">Soon</span></div></nav></div><div class="flex items-center gap-4"><a class="hidden sm:inline-flex items-center justify-center bg-primary-container text-on-primary-container hover:bg-primary font-label-md text-label-md rounded-full px-5 py-2.5 shadow-sm transition-all" data-path="post-ad" href="#">+ Post Your Ad</a><div class="relative group"><button class="flex items-center focus:outline-none focus:ring-2 focus:ring-primary rounded-full" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIzDPH9L1OxPLmTZU22407UZAXghxUQd8BUj6Px8XctTBkO5VMv7E_IzSk1uzXIl1Fzw_IqKwetjO5zxeq0ux30nxFnX-mAuc6krSTx81AafhLf8MANN6F1dsQtvYjrHZZKJ9JfWihzfi7KGnQJdyDtiw3m3exi8Nq4IgLJTymW0InV6LPlbdf1F4DIAlivMDne7tMEKpSUkkN4NJCqjruyge114wZKHGzVhTMIyI"></button><div class="absolute right-0 top-full mt-2 w-52 bg-surface-container-lowest rounded-DEFAULT border border-surface-variant shadow-lg py-2 hidden group-hover:block hover:block z-50"><div class="px-4 py-2 border-b border-surface-variant"><p class="font-label-md text-label-md text-on-surface truncate">Account</p><p class="font-body-sm text-body-sm text-on-surface-variant truncate">user@realestate.com</p></div><a class="flex items-center px-4 py-2.5 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="my-listings" href="#">My Listings</a><a class="flex items-center px-4 py-2.5 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="add-listing" href="#">Add Listing</a><a class="flex items-center px-4 py-2.5 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="account-settings" href="#">Account Settings</a><div class="my-1 border-t border-surface-variant"></div><a class="flex items-center px-4 py-2.5 font-label-md text-label-md text-error hover:bg-error-container hover:text-on-error-container transition-colors" data-path="login" href="#">Log out</a></div></div></div></div></header><main class="w-full pt-20 min-h-screen bg-surface"><div class="flex flex-col w-full">
+<!-- Sub-Header / Hero Context -->
+<section class="relative w-full bg-gradient-to-r from-primary via-primary-container to-secondary-container text-on-primary-container px-6 lg:px-12 py-8 overflow-hidden shadow-sm">
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-surface-container-lowest/10 blur-3xl pointer-events-none"></div>
+<div class="absolute left-1/3 -bottom-20 w-80 h-80 rounded-full bg-tertiary-fixed/15 blur-2xl pointer-events-none"></div>
+<div class="relative max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="space-y-3">
+<div class="flex items-center gap-2 font-label-caps text-label-caps text-secondary-fixed tracking-wider uppercase">
+<span>RealEstate</span>
+<span class="opacity-60">/</span>
+<span class="text-surface-container-lowest font-bold">For Rent in Greater Bengaluru &amp; Mumbai Metro</span>
+</div>
+<div class="flex flex-wrap items-baseline gap-3">
+<h1 class="font-headline-xl text-headline-xl text-surface-container-lowest font-extrabold tracking-tight">
+            Curated Long &amp; Flexible Leases
+          </h1>
+<span class="font-label-md text-label-md px-3 py-1 rounded-full bg-surface-container-lowest/20 backdrop-blur-md text-surface-container-lowest font-medium">
+            348 Available Homes
+          </span>
+</div>
+<p class="font-body-md text-body-md text-secondary-fixed max-w-2xl">
+          Architect-designed apartments, penthouses, and bespoke townhomes with transparent leases, verified landlords, and frictionless digital move-ins.
+        </p>
+<!-- Quick filter toggle pills -->
+<div class="flex flex-wrap items-center gap-2 pt-2">
+<button class="group flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md shadow-sm hover:bg-surface-bright transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>Monthly Rental</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest/15 backdrop-blur-md text-surface-container-lowest hover:bg-surface-container-lowest/25 font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+<span>Short-term Lease</span>
+</button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest/15 backdrop-blur-md text-surface-container-lowest hover:bg-surface-container-lowest/25 font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">pets</span>
+<span>Pet Friendly</span>
+<span class="px-1.5 py-0.2 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps font-bold">142</span>
+</button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest/15 backdrop-blur-md text-surface-container-lowest hover:bg-surface-container-lowest/25 font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">chair</span>
+<span>Furnished</span>
+</button>
+</div>
+</div>
+<!-- Quick Metrics Pill -->
+<div class="hidden lg:flex items-center gap-6 px-5 py-3 rounded-2xl bg-surface-container-lowest/10 backdrop-blur-md text-surface-container-lowest shrink-0">
+<div>
+<div class="font-headline-sm text-headline-sm font-bold">₹28,500</div>
+<div class="font-label-caps text-label-caps text-secondary-fixed uppercase">Median Rate/mo</div>
+</div>
+<div class="w-px h-8 bg-surface-container-lowest/20"></div>
+<div>
+<div class="font-headline-sm text-headline-sm font-bold">98.4%</div>
+<div class="font-label-caps text-label-caps text-secondary-fixed uppercase">Instant Verify</div>
+</div>
+<div class="w-px h-8 bg-surface-container-lowest/20"></div>
+<div>
+<div class="font-headline-sm text-headline-sm font-bold">&lt; 2 hrs</div>
+<div class="font-label-caps text-label-caps text-secondary-fixed uppercase">Avg. Response</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sticky Filter Bar -->
+<section class="sticky top-20 z-40 w-full bg-surface-container-lowest shadow-md">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 py-3.5">
+<div class="flex flex-wrap lg:flex-nowrap items-center justify-between gap-3">
+<!-- Search Location Input -->
+<div class="relative flex-1 min-w-[240px]">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full pl-11 pr-4 py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary shadow-sm" placeholder="Search city, neighborhood, or address..." type="text" value="Bengaluru, Karnataka — Greater Metro">
+</div>
+<!-- Rent Price Range Filter Dropdown -->
+<div class="relative group">
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-DEFAULT bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">payments</span>
+<span>₹10,000 - ₹50,000 / mo</span>
+<span class="material-symbols-outlined text-[16px] text-outline">expand_more</span>
+</button>
+</div>
+<!-- Beds & Baths Dropdown -->
+<div class="relative group">
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-DEFAULT bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-outline">bed</span>
+<span>₹1,000 - ₹5,000 / mo</span>
+<span class="material-symbols-outlined text-[16px] text-outline">expand_more</span>
+</button>
+</div>
+<div class="relative group">
+<button class="flex items-center gap-2 px-4 py-2.5 rounded-DEFAULT bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-outline">bathtub</span>
+<span>₹1,000 - ₹5,000 / mo</span>
+<span class="material-symbols-outlined text-[16px] text-outline">expand_more</span>
+</button>
+</div>
+<!-- Pet Friendly Quick Toggle -->
+<label class="flex items-center gap-2 px-4 py-2 rounded-DEFAULT bg-surface-container-low hover:bg-surface-container cursor-pointer select-none transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox">
+<span class="font-label-md text-label-md text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">pets</span>
+            Pets Allowed
+          </span>
+</label>
+<!-- Move-in Date Picker -->
+<div class="flex items-center gap-2 px-4 py-2.5 rounded-DEFAULT bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-sm transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[18px] text-outline">event_available</span>
+<span>Move-in: Jun 1</span>
+<span class="material-symbols-outlined text-[16px] text-outline">calendar_today</span>
+</div>
+<!-- Reset / All Filters -->
+<button class="flex items-center gap-1.5 px-4 py-2.5 rounded-DEFAULT bg-primary-fixed text-on-primary-fixed hover:bg-secondary-fixed transition-colors font-label-md text-label-md" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span class="hidden sm:inline">₹10,000 - ₹50,000 / mo</span>
+<span class="w-5 h-5 rounded-full bg-primary text-on-primary text-[11px] font-bold flex items-center justify-center">4</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Split View Marketplace Layout: 2-Col Cards (Left 58%) + Interactive Map (Right 42%) -->
+<div class="w-full max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8 py-6">
+<div class="flex flex-col lg:flex-row gap-6 items-start">
+<!-- LEFT SIDE: Rental Listings Header & 2-Column Grid -->
+<div class="w-full lg:w-[58%] xl:w-[60%] flex flex-col gap-5">
+<!-- Results Bar & Sorting Control -->
+<div class="flex flex-wrap items-center justify-between gap-4 px-2">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">348 Rentals</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">• Updated 12 mins ago</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Sort by:</span>
+<div class="relative">
+<select class="bg-surface-container-lowest text-on-surface font-label-md text-label-md px-3.5 py-1.5 pr-8 rounded-full shadow-sm focus:outline-none focus:ring-2 focus:ring-primary appearance-none cursor-pointer">
+<option>Price: Low to High</option>
+<option selected="">Featured &amp; Verified</option>
+<option>Price: High to Low</option>
+<option>Earliest Move-in Date</option>
+<option>Highest Landlord Rating</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none text-outline text-[16px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Rental Cards Grid (2-Columns on md+) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<!-- Card 1: Selected / Highlighted ($2,200/mo) -->
+<article class="group relative flex flex-col rounded-2xl bg-surface-container-lowest shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 overflow-hidden ring-2 ring-primary">
+<!-- Image Viewport -->
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sunlit architectural loft apartment in Austin Texas with exposed steel beams, warm oak hardwood flooring, oversized black-framed factory windows overlooking downtown greenery, styled with modern Scandinavian furniture, soft violet accent velvet cushion, warm ambient morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgKdxoPjwIVvgt3ZV0e4hHz7YsW3fzaJFVD8l40OxlB_IInQrhsV0Qp-I3An2Hlh_iL4WM5pDu2Gk7CYgB7tFMLMbbg2DGbOdeXX-V9j3FxQbO0MmxN1XdWVbQjHqyMAVs34e7bVTKx1s19Gd0US6f7bs7vc4a1poJ2Yc3z4GMVvv9O13dXS_hblyJ2Nn0cvmAEiJ5XoIfA9-4ilQoMLCW6RblTUuBeGx3CPNk88M">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-black/20"></div>
+<!-- Top Floating Pills -->
+<div class="absolute top-3 left-3 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-caps text-label-caps uppercase tracking-wider shadow-md">
+                  FOR RENT
+                </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps uppercase tracking-wider shadow-sm">
+                  Apartment
+                </span>
+</div>
+<!-- Save Favorite Button -->
+<button aria-label="Save Property" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md hover:bg-surface-container-lowest text-error flex items-center justify-center shadow-md transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &quot;FILL&quot; 1;">favorite</span>
+</button>
+<!-- Move-in pill on bottom image overlay -->
+<div class="absolute bottom-3 left-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-inverse-surface/75 backdrop-blur-md text-inverse-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed">bolt</span>
+<span>Available June 1st</span>
+</div>
+</div>
+<!-- Content Body -->
+<div class="p-4 sm:p-5 flex flex-col flex-1 justify-between gap-3">
+<div>
+<!-- Price Header -->
+<div class="flex items-baseline justify-between gap-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-extrabold text-primary">₹24,000</span>
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">/ mo</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps font-bold">
+                    Active Selection
+                  </span>
+</div>
+<!-- Title & Location -->
+<h2 class="mt-1 font-headline-sm text-headline-sm font-bold text-on-surface group-hover:text-primary transition-colors line-clamp-1">
+                  The Congress South Loft #4B
+                </h2>
+<div class="flex items-center gap-1 text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0">location_on</span>
+<span class="font-body-sm text-body-sm truncate">1420 Richmond Road #4B, Ashok Nagar, Bengaluru</span>
+</div>
+</div>
+<!-- Specs Grid -->
+<div class="flex items-center justify-between py-2.5 px-3 rounded-DEFAULT bg-surface-container-low text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bed</span>
+<span class="font-label-md text-label-md font-semibold">1 Bed</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bathtub</span>
+<span class="font-label-md text-label-md font-semibold">1 Bath</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">square_foot</span>
+<span class="font-label-md text-label-md font-semibold">820 sqft</span>
+</div>
+</div>
+<!-- Micro Badges (Pets + Utilities) -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">pets</span>
+<span>Pets Welcome</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+<span>Water &amp; Trash Inc.</span>
+</span>
+</div>
+<!-- CTA Row -->
+<div class="pt-2 flex items-center gap-2.5">
+<button class="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md shadow-sm transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>Email Owner</span>
+</button>
+<button aria-label="Quick Tour" class="w-10 h-10 rounded-xl bg-surface-container hover:bg-surface-variant text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_add_on</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2: $3,450/mo Townhouse -->
+<article class="group relative flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 overflow-hidden">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern high-end luxury two-story townhouse in Austin Texas with clean limestone facade, black timber slat details, glass terrace with planters, manicured xeriscape front courtyard, golden hour sunset glow reflecting on floor-to-ceiling windows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKZ8hVJA9PlpH5afUvNW2QZdb4b2mq0kH0UHLAoBV73Wnj4fzbVIFSVN9rfx25HTR7ECftPflB6EPF2fRRN2hfqjXdbbtur8Ld9b6r7aW7JVFiqsqnFWDfghLBNbHn_GAq4ma6H0r8FcDQ-9YSnRYgLXg2bE39dlilqYXi5Bo48G9nfFdnjXBqx4GFZyF9inPSnKCv2VZ5GoiEsVMLytkL3lF2TBBQ0fMrNQhWaiw">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-black/20"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-caps text-label-caps uppercase tracking-wider shadow-md">
+                  FOR RENT
+                </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps uppercase tracking-wider shadow-sm">
+                  Townhouse
+                </span>
+</div>
+<button aria-label="Save Property" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md hover:bg-surface-container-lowest text-outline hover:text-error flex items-center justify-center shadow-md transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-inverse-surface/75 backdrop-blur-md text-inverse-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed">verified</span>
+<span>Verified Private Host</span>
+</div>
+</div>
+<div class="p-4 sm:p-5 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-baseline justify-between gap-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-extrabold text-on-surface">₹45,000</span>
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">/ mo</span>
+</div>
+<span class="font-body-sm text-body-sm text-tertiary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">electric_bolt</span> Fast Move-In
+                  </span>
+</div>
+<h2 class="mt-1 font-headline-sm text-headline-sm font-bold text-on-surface group-hover:text-primary transition-colors line-clamp-1">Koramangala 4th Block Villa</h2>
+<div class="flex items-center gap-1 text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0">location_on</span>
+<span class="font-body-sm text-body-sm truncate">812 80 Feet Road, Koramangala, Bengaluru</span>
+</div>
+</div>
+<div class="flex items-center justify-between py-2.5 px-3 rounded-DEFAULT bg-surface-container-low text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bed</span>
+<span class="font-label-md text-label-md font-semibold">3 Beds</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bathtub</span>
+<span class="font-label-md text-label-md font-semibold">2.5 Baths</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">square_foot</span>
+<span class="font-label-md text-label-md font-semibold">1,640 sqft</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">local_parking</span>
+<span>2 Car Garage</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">pets</span>
+<span>Pet Friendly</span>
+</span>
+</div>
+<div class="pt-2 flex items-center gap-2.5">
+<button class="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-surface-container hover:bg-primary-fixed hover:text-on-primary-fixed text-on-surface font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>Email Owner</span>
+</button>
+<button aria-label="Quick Tour" class="w-10 h-10 rounded-xl bg-surface-container hover:bg-surface-variant text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_add_on</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 3: $1,850/mo Studio -->
+<article class="group relative flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 overflow-hidden">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern boutique studio apartment with minimalist interior, bespoke built-in Murphy bed, natural terrazzo kitchen counter, subtle violet designer lamp, bright morning sun streaming through casement windows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5NOjVo3WaSILqteIS7FgTRRfP4SaPuW4I0SuR5IHJWhqG8ynH3Jx1d2-zGEedfDoJJR2Mbu83GyCsXlYHH-Bok1XL0A5kldkCcECheDuphJqT8WRH7xn-QK3_wgf8I8flMAyyz2LgE_3ZpeMnFPgY9gPd7Mxy2q_G8UrgL6hmPJZCiEfsQQrWKTkQy85-HL4aYLhaDls6yoaoL4JFNTases73fZ2vCDakEblBbJY">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-black/20"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-caps text-label-caps uppercase tracking-wider shadow-md">
+                  FOR RENT
+                </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps uppercase tracking-wider shadow-sm">
+                  Apartment
+                </span>
+</div>
+<button aria-label="Save Property" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md hover:bg-surface-container-lowest text-outline hover:text-error flex items-center justify-center shadow-md transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-inverse-surface/75 backdrop-blur-md text-inverse-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed">eco</span>
+<span>All Utilities Included</span>
+</div>
+</div>
+<div class="p-4 sm:p-5 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-baseline justify-between gap-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-extrabold text-on-surface">₹18,500</span>
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">/ mo</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline font-medium">No deposit promo</span>
+</div>
+<h2 class="mt-1 font-headline-sm text-headline-sm font-bold text-on-surface group-hover:text-primary transition-colors line-clamp-1">Indiranagar Garden Studio</h2>
+<div class="flex items-center gap-1 text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0">location_on</span>
+<span class="font-body-sm text-body-sm truncate">2104 12th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru</span>
+</div>
+</div>
+<div class="flex items-center justify-between py-2.5 px-3 rounded-DEFAULT bg-surface-container-low text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bed</span>
+<span class="font-label-md text-label-md font-semibold">Studio</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bathtub</span>
+<span class="font-label-md text-label-md font-semibold">1 Bath</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">square_foot</span>
+<span class="font-label-md text-label-md font-semibold">580 sqft</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">bolt</span>
+<span>Utilities Included</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps uppercase">
+<span>Flexible 6-12 Mo</span>
+</span>
+</div>
+<div class="pt-2 flex items-center gap-2.5">
+<button class="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-surface-container hover:bg-primary-fixed hover:text-on-primary-fixed text-on-surface font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>Email Owner</span>
+</button>
+<button aria-label="Quick Tour" class="w-10 h-10 rounded-xl bg-surface-container hover:bg-surface-variant text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_add_on</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 4: $2,700/mo 2-Bed -->
+<article class="group relative flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 overflow-hidden">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Interior of an upscale contemporary apartment with open concept kitchen, marble waterfall kitchen island, matte black hardware, floor-to-ceiling balcony glass door showing urban skyline, warm recessed architectural LED ceiling lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9XR8xUMK9NbsSaUNhXdW6a8PaNxBtjWQPMo26zBZ38Vm0cGy3lZVZ7WdBkWqejuQeTwA7RVsxNL6ya4KhTMSrhfiXHdRAOpXVoRQk0IDQS9echmHLjT-mXqxFDJl86TJMQqrqkNNJSvGrAx9Qld8FBa9Gudghl2IhTnSOmNPmWOxQw9XHk2H8jIunIMMo-C4K5GQZM0TEiYEn7mGzpFQX4ew9b-BOB0wyj-i8QPc">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-black/20"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-caps text-label-caps uppercase tracking-wider shadow-md">
+                  FOR RENT
+                </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps uppercase tracking-wider shadow-sm">
+                  Apartment
+                </span>
+</div>
+<button aria-label="Save Property" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md hover:bg-surface-container-lowest text-outline hover:text-error flex items-center justify-center shadow-md transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-inverse-surface/75 backdrop-blur-md text-inverse-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed">pool</span>
+<span>Rooftop Infinity Pool</span>
+</div>
+</div>
+<div class="p-4 sm:p-5 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-baseline justify-between gap-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-extrabold text-on-surface">₹38,000</span>
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">/ mo</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium">1 Mo Free</span>
+</div>
+<h2 class="mt-1 font-headline-sm text-headline-sm font-bold text-on-surface group-hover:text-primary transition-colors line-clamp-1">
+                  The Skyline Residences #902
+                </h2>
+<div class="flex items-center gap-1 text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0">location_on</span>
+<span class="font-body-sm text-body-sm truncate">300 Senapati Bapat Marg, Lower Parel, Mumbai</span>
+</div>
+</div>
+<div class="flex items-center justify-between py-2.5 px-3 rounded-DEFAULT bg-surface-container-low text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bed</span>
+<span class="font-label-md text-label-md font-semibold">2 Beds</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bathtub</span>
+<span class="font-label-md text-label-md font-semibold">2 Baths</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">square_foot</span>
+<span class="font-label-md text-label-md font-semibold">1,090 sqft</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">pets</span>
+<span>Pets Allowed</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">fitness_center</span>
+<span>Full Gym</span>
+</span>
+</div>
+<div class="pt-2 flex items-center gap-2.5">
+<button class="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-surface-container hover:bg-primary-fixed hover:text-on-primary-fixed text-on-surface font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>Email Owner</span>
+</button>
+<button aria-label="Quick Tour" class="w-10 h-10 rounded-xl bg-surface-container hover:bg-surface-variant text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_add_on</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 5: $4,100/mo Penthouse -->
+<article class="group relative flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 overflow-hidden">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Ultra-luxury modern penthouse living space with panoramic wraparound glass curtain walls overlooking Lady Bird Lake in Austin, high ceilings, plush velvet sectional couch, architectural fireplace, designer chandelier." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtcBccFgbtipsEHsrKzBgjbvf8WOseWXCB3GDK1EwxExIVxR-LDPpfLDXZL4AGjUUhPq18ygx4ucqsD2HTWKAvVXeEo-B5Q-kWdUhVm_PyJrig3s7cTlmApmC7xaBon7mDrWZtdW2Y2-Gd9dI2AXE47PNE7cDvk9ROAaEWe0tzHLv875DlwXqhfkZ-5V1-vJhK6wuw8NyPj9wSh6Q0FokxMku-FGAG6QawabhJ-qY">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-black/20"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-caps text-label-caps uppercase tracking-wider shadow-md">
+                  FOR RENT
+                </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps uppercase tracking-wider shadow-sm">
+                  Penthouse
+                </span>
+</div>
+<button aria-label="Save Property" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md hover:bg-surface-container-lowest text-outline hover:text-error flex items-center justify-center shadow-md transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-inverse-surface/75 backdrop-blur-md text-inverse-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed">star</span>
+<span>Furnished Available</span>
+</div>
+</div>
+<div class="p-4 sm:p-5 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-baseline justify-between gap-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-extrabold text-on-surface">₹48,000</span>
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">/ mo</span>
+</div>
+<span class="font-body-sm text-body-sm text-tertiary font-semibold">Concierge 24/7</span>
+</div>
+<h2 class="mt-1 font-headline-sm text-headline-sm font-bold text-on-surface group-hover:text-primary transition-colors line-clamp-1">
+                  The Monarch Tower Penthouse B
+                </h2>
+<div class="flex items-center gap-1 text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0">location_on</span>
+<span class="font-body-sm text-body-sm truncate">805 Altamount Road, Cumballa Hill, Mumbai</span>
+</div>
+</div>
+<div class="flex items-center justify-between py-2.5 px-3 rounded-DEFAULT bg-surface-container-low text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bed</span>
+<span class="font-label-md text-label-md font-semibold">3 Beds</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bathtub</span>
+<span class="font-label-md text-label-md font-semibold">3 Baths</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">square_foot</span>
+<span class="font-label-md text-label-md font-semibold">2,150 sqft</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">pets</span>
+<span>Pets Allowed</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">chair</span>
+<span>Furnished</span>
+</span>
+</div>
+<div class="pt-2 flex items-center gap-2.5">
+<button class="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-surface-container hover:bg-primary-fixed hover:text-on-primary-fixed text-on-surface font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>Email Owner</span>
+</button>
+<button aria-label="Quick Tour" class="w-10 h-10 rounded-xl bg-surface-container hover:bg-surface-variant text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_add_on</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 6: $1,950/mo East Austin Modern Flat -->
+<article class="group relative flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 overflow-hidden">
+<div class="relative w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Chic modern flat in East Austin with warm cedar accent ceilings, polished concrete floors, matte emerald cabinetry, cozy sunny reading nook with fiddle leaf fig plant, contemporary minimalist aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDfr_eSEwS6MalnXxsXLiGJ_qyDeVaQ-EA26NISE8vTGFV4w-gnqrVvd_TP08pwLwY7gUIuYJNEQmx6YRv7-kIvK1A2IducVUBRjgGui8kE-6Cmh4ZwTNUFxYJ7anFZZGmf6qHXA6v0905ZiePQisbr2bMuyrBh87f5RXX9ZUH6aBK1uTkCwDxPmtTT7XRzMFLNMsGblqe4wsuGvzdS5SVkBK9G5bUNyvFpA5D6T0">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-black/20"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-caps text-label-caps uppercase tracking-wider shadow-md">
+                  FOR RENT
+                </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-caps text-label-caps uppercase tracking-wider shadow-sm">
+                  Apartment
+                </span>
+</div>
+<button aria-label="Save Property" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-md hover:bg-surface-container-lowest text-outline hover:text-error flex items-center justify-center shadow-md transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-inverse-surface/75 backdrop-blur-md text-inverse-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed">directions_walk</span>
+<span>Walkscore: 94</span>
+</div>
+</div>
+<div class="p-4 sm:p-5 flex flex-col flex-1 justify-between gap-3">
+<div>
+<div class="flex items-baseline justify-between gap-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-extrabold text-on-surface">₹22,500</span>
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">/ mo</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline font-medium">Available Now</span>
+</div>
+<h2 class="mt-1 font-headline-sm text-headline-sm font-bold text-on-surface group-hover:text-primary transition-colors line-clamp-1">
+                  East 6th Creative Lofts #308
+                </h2>
+<div class="flex items-center gap-1 text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0">location_on</span>
+<span class="font-body-sm text-body-sm truncate">1601 Cyber City Road, DLF Phase 2, Gurugram</span>
+</div>
+</div>
+<div class="flex items-center justify-between py-2.5 px-3 rounded-DEFAULT bg-surface-container-low text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bed</span>
+<span class="font-label-md text-label-md font-semibold">1 Bed</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">bathtub</span>
+<span class="font-label-md text-label-md font-semibold">1 Bath</span>
+</div>
+<div class="w-px h-3.5 bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">square_foot</span>
+<span class="font-label-md text-label-md font-semibold">745 sqft</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">local_laundry_service</span>
+<span>In-Unit W/D</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[13px]">pets</span>
+<span>Pet Friendly</span>
+</span>
+</div>
+<div class="pt-2 flex items-center gap-2.5">
+<button class="flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-surface-container hover:bg-primary-fixed hover:text-on-primary-fixed text-on-surface font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>Email Owner</span>
+</button>
+<button aria-label="Quick Tour" class="w-10 h-10 rounded-xl bg-surface-container hover:bg-surface-variant text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_add_on</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination Bar -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-lowest shadow-sm mt-3">
+<button class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-colors disabled:opacity-40" disabled="" type="button">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+<span>Previous</span>
+</button>
+<div class="flex items-center gap-1">
+<span class="w-9 h-9 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center font-bold">1</span>
+<button class="w-9 h-9 rounded-full hover:bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center transition-colors" type="button">2</button>
+<button class="w-9 h-9 rounded-full hover:bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center transition-colors" type="button">3</button>
+<span class="w-7 text-center text-outline">...</span>
+<button class="w-9 h-9 rounded-full hover:bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center transition-colors" type="button">18</button>
+</div>
+<button class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary-fixed text-on-primary-fixed hover:bg-secondary-fixed font-label-md text-label-md transition-colors" type="button">
+<span>Next</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- RIGHT SIDE: Sticky Map View (42% / 40%) -->
+<div class="w-full lg:w-[42%] xl:w-[40%] lg:sticky lg:top-[144px] h-[640px] lg:h-[calc(100vh-164px)] min-h-[580px] rounded-3xl overflow-hidden shadow-lg relative flex flex-col">
+<!-- Google Maps Static Container with Pin overlays -->
+<div class="absolute inset-0 w-full h-full bg-[#e8ece9] overflow-hidden select-none" data-location="Bengaluru, Karnataka, India"><svg class="absolute inset-0 w-full h-full opacity-60" preserveAspectRatio="xMidYMid slice" viewBox="0 0 800 1000"><rect width="800" height="1000" fill="#e5eee4"></rect><path d="M-20,180 Q160,210 280,240 T540,230 T820,290" fill="none" stroke="#ffffff" stroke-width="16"></path><path d="M-20,380 Q190,360 410,400 T720,370 T820,410" fill="none" stroke="#ffd899" stroke-width="10"></path><path d="M-20,600 Q200,620 440,580 T750,640 T820,620" fill="none" stroke="#ffd899" stroke-width="12"></path><path d="M-20,780 Q210,810 500,770 T820,830" fill="none" stroke="#ffffff" stroke-width="14"></path><path d="M140,-20 Q160,250 180,500 T150,850 T170,1020" fill="none" stroke="#ffffff" stroke-width="12"></path><path d="M390,-20 Q400,240 430,480 T380,820 T420,1020" fill="none" stroke="#ffd899" stroke-width="14"></path><path d="M620,-20 Q590,260 630,520 T610,840 T640,1020" fill="none" stroke="#ffffff" stroke-width="12"></path><path d="M470,180 Q560,190 570,270 Q550,330 460,320 Q420,280 430,220 Z" fill="#b8daf2" stroke="#9dc7e8" stroke-width="2"></path><path d="M230,470 Q280,480 290,530 Q270,580 220,570 Q190,540 200,500 Z" fill="#b8daf2" stroke="#9dc7e8" stroke-width="2"></path><path d="M220,280 Q320,260 340,360 Q270,390 200,350 Z" fill="#cde8ce" stroke="#b5dcb7" stroke-width="1.5"></path><path d="M510,620 Q640,610 650,710 Q580,740 500,710 Z" fill="#cde8ce" stroke="#b5dcb7" stroke-width="1.5"></path><path d="M70,340 L380,400 M430,420 L760,490 M370,120 L440,240 M600,450 L780,590 M180,720 L390,790" fill="none" stroke="#ffffff" stroke-width="6"></path></svg><div class="absolute top-[23%] left-[58%] -translate-x-1/2 -translate-y-1/2 px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm shadow-sm pointer-events-none text-center"><div class="font-label-caps text-label-caps font-bold text-primary tracking-wider uppercase">Ulsoor Lake</div></div><div class="absolute top-[16%] left-[30%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-lowest/70 backdrop-blur-xs shadow-xs pointer-events-none font-label-caps text-label-caps font-bold text-on-surface-variant/90 tracking-wide uppercase">MG Road / Central</div><div class="absolute top-[36%] left-[72%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-lowest/70 backdrop-blur-xs shadow-xs pointer-events-none font-label-caps text-label-caps font-bold text-on-surface-variant/90 tracking-wide uppercase">Indiranagar</div><div class="absolute top-[48%] left-[64%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-lowest/70 backdrop-blur-xs shadow-xs pointer-events-none font-label-caps text-label-caps font-bold text-on-surface-variant/90 tracking-wide uppercase">Domlur &amp; HAL</div><div class="absolute top-[40%] left-[28%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-lowest/70 backdrop-blur-xs shadow-xs pointer-events-none font-label-caps text-label-caps font-bold text-on-surface-variant/90 tracking-wide uppercase">Richmond Town</div><div class="absolute top-[65%] left-[36%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-lowest/70 backdrop-blur-xs shadow-xs pointer-events-none font-label-caps text-label-caps font-bold text-on-surface-variant/90 tracking-wide uppercase">Koramangala</div><div class="absolute top-[78%] left-[60%] -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-surface-container-lowest/70 backdrop-blur-xs shadow-xs pointer-events-none font-label-caps text-label-caps font-bold text-on-surface-variant/90 tracking-wide uppercase">HSR Layout</div><div class="absolute inset-0 bg-primary/5 pointer-events-none"></div><div class="absolute top-4 left-4 right-4 z-20 flex items-center justify-between pointer-events-auto"><div class="flex items-center p-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-md text-on-surface"><button class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm" type="button">Map</button><button class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" type="button">Satellite</button><button class="px-3 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md flex items-center gap-1 transition-colors" type="button"><span class="material-symbols-outlined text-[15px]">commute</span><span class="hidden sm:inline">Metro/Transit</span></button></div><div class="flex items-center gap-2"><div class="flex flex-col rounded-xl bg-surface-container-lowest/90 backdrop-blur-md shadow-md overflow-hidden"><button aria-label="Zoom In" class="w-9 h-9 flex items-center justify-center hover:bg-surface-container text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">add</span></button><div class="w-full h-px bg-surface-variant"></div><button aria-label="Zoom Out" class="w-9 h-9 flex items-center justify-center hover:bg-surface-container text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">remove</span></button></div><button aria-label="Fullscreen map" class="w-9 h-9 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md hover:bg-surface-container text-on-surface flex items-center justify-center shadow-md transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">fullscreen</span></button></div></div><div class="absolute top-[38%] left-[72%] -translate-x-1/2 -translate-y-1/2 z-30 group cursor-pointer"><div class="relative flex items-center gap-1 px-3 py-1.5 rounded-full bg-primary text-on-primary font-headline-sm text-headline-sm font-extrabold shadow-xl ring-4 ring-primary-fixed scale-110 transition-transform"><span class="material-symbols-outlined text-[16px]">apartment</span><span>₹38k/mo</span><div class="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-3 h-3 bg-primary rotate-45"></div></div></div><div class="absolute top-[64%] left-[38%] -translate-x-1/2 -translate-y-1/2 z-20 group cursor-pointer"><div class="relative flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md font-bold shadow-md hover:scale-105 hover:bg-primary-fixed hover:text-on-primary-fixed transition-all"><span>₹45k/mo</span><div class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-surface-container-lowest rotate-45 group-hover:bg-primary-fixed transition-colors"></div></div></div><div class="absolute top-[42%] left-[28%] -translate-x-1/2 -translate-y-1/2 z-20 group cursor-pointer"><div class="relative flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md font-bold shadow-md hover:scale-105 hover:bg-primary-fixed hover:text-on-primary-fixed transition-all"><span>₹28k/mo</span><div class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-surface-container-lowest rotate-45 group-hover:bg-primary-fixed transition-colors"></div></div></div><div class="absolute top-[48%] left-[62%] -translate-x-1/2 -translate-y-1/2 z-20 group cursor-pointer"><div class="relative flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md font-bold shadow-md hover:scale-105 hover:bg-primary-fixed hover:text-on-primary-fixed transition-all"><span>₹35k/mo</span><div class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-surface-container-lowest rotate-45 group-hover:bg-primary-fixed transition-colors"></div></div></div><div class="absolute top-[76%] left-[62%] -translate-x-1/2 -translate-y-1/2 z-20 group cursor-pointer"><div class="relative flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md font-bold shadow-md hover:scale-105 hover:bg-primary-fixed hover:text-on-primary-fixed transition-all"><span class="text-tertiary">★</span><span>₹48k/mo</span><div class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-surface-container-lowest rotate-45 group-hover:bg-primary-fixed transition-colors"></div></div></div><div class="absolute top-[28%] left-[45%] -translate-x-1/2 -translate-y-1/2 z-20 group cursor-pointer"><div class="relative flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md font-bold shadow-md hover:scale-105 hover:bg-primary-fixed hover:text-on-primary-fixed transition-all"><span>₹32k/mo</span><div class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-surface-container-lowest rotate-45 group-hover:bg-primary-fixed transition-colors"></div></div></div><div class="absolute top-[18%] left-[32%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer opacity-85"><div class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm font-semibold shadow-sm">₹25k</div></div><div class="absolute top-[52%] left-[82%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer opacity-85"><div class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm font-semibold shadow-sm">₹18k</div></div><div class="absolute bottom-4 left-4 right-4 z-30 pointer-events-auto"><div class="relative bg-surface-container-lowest/95 backdrop-blur-xl rounded-2xl p-4 shadow-2xl flex flex-col gap-3"><button aria-label="Dismiss preview" class="absolute top-3 right-3 w-6 h-6 rounded-full bg-surface-container hover:bg-surface-variant text-outline flex items-center justify-center transition-colors" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button><div class="flex items-center gap-3.5 pr-6"><div class="relative w-20 h-20 rounded-xl overflow-hidden shrink-0 bg-surface-container"><img class="w-full h-full object-cover" data-alt="Close up architectural detail of polished modern flat interior in Indiranagar Bengaluru" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfk7THnRF4dHQkGts3ubS2B9K5zbc3AXVWViXvPyBqBIjXNpEND2pMEHsRK9cv2pzu0DYrb2-qvxUQrppzTv6MDsAOpArppexUhkocMm1AcAvIoe_9XRRM8OImem-qB5JBzVWJELxiOmpksuG6IU5-Y9ITbMLiDuvIGL6d4cPo1arPT-NfilYW8jvaiYWnPBiJkmeQvXwXmIfq7SwK_FGp3yxumVU0f-KJJKUEOmY"><div class="absolute top-1 left-1 px-1.5 py-0.5 rounded bg-primary text-on-primary text-[9px] font-bold">RENT</div></div><div class="flex-1 min-w-0"><div class="flex items-baseline gap-1.5"><span class="font-headline-sm text-headline-sm font-bold text-primary">₹38,000</span><span class="font-label-sm text-label-sm text-on-surface-variant">/ month</span></div><h3 class="font-label-md text-label-md font-bold text-on-surface truncate">The Palm Residency #4B</h3><p class="font-body-sm text-body-sm text-on-surface-variant truncate">1420 The Palm Residency, 100 Ft Rd, Indiranagar, Bengaluru</p><div class="flex items-center gap-3 mt-1 text-on-surface-variant font-body-sm text-body-sm"><span>2 BHK</span><span>•</span><span>2 Baths</span><span>•</span><span>1,240 sqft</span></div></div></div><div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 bg-surface-container-low p-2.5 rounded-xl"><div class="flex items-center gap-2"><div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[16px]">schedule</span></div><div class="text-left leading-tight"><div class="font-label-sm text-label-sm font-bold text-on-surface">Verified Landlord</div><div class="font-body-sm text-body-sm text-primary font-medium flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Typically responds within 1 hr</div></div></div><button class="flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md shadow-sm transition-all whitespace-nowrap" type="button"><span class="material-symbols-outlined text-[16px]">mail</span><span>Contact Owner</span></button></div></div></div></div>
+</div>
+</div>
+</div>
+<!-- Bottom Informational Floating / Drawer Prompt (Mobile map/list dock toggle for small screens) -->
+<div class="lg:hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50">
+<div class="flex items-center gap-2 p-1.5 rounded-full bg-inverse-surface/90 backdrop-blur-md shadow-xl text-inverse-on-surface">
+<button class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">view_list</span>
+<span>List View (348)</span>
+</button>
+<button class="flex items-center gap-1.5 px-4 py-2 rounded-full hover:bg-inverse-surface text-inverse-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">map</span>
+<span>Map</span>
+</button>
+</div>
+</div>
+</div></main><footer class="w-full bg-inverse-surface text-inverse-on-surface pt-16 pb-12"><div class="w-full px-8 max-w-7xl mx-auto"><div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-12 border-b border-outline-variant/20"><div class="space-y-4"><p class="font-body-sm text-body-sm text-surface-variant leading-relaxed">The premier architectural marketplace connecting discerning homebuyers, property investors, and top-tier real estate professionals worldwide.</p></div><div><h4 class="font-label-caps text-label-caps uppercase text-surface-variant mb-4">Properties</h4><ul class="space-y-2.5"><li data-path="for-sale"><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="for-sale" href="#">For Sale</a></li><li data-path="for-rent"><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="for-rent" href="#">For Rent</a></li><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="post-ad" href="#">Post Your Ad</a></li><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="my-listings" href="#">Featured Listings</a></li></ul></div><div><h4 class="font-label-caps text-label-caps uppercase text-surface-variant mb-4">Company</h4><ul class="space-y-2.5"><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="terms-and-privacy" href="#">Terms of Service</a></li><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="terms-and-privacy" href="#">Privacy Policy</a></li><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="contact" href="#">Contact</a></li><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="for-sale" href="#">Market Insights</a></li></ul></div><div><h4 class="font-label-caps text-label-caps uppercase text-surface-variant mb-4">Disclaimers</h4><p class="font-body-sm text-body-sm text-surface-variant leading-relaxed">Equal Housing Opportunity. All information provided is deemed reliable but is not guaranteed and should be independently verified. Property details and pricing subject to change without notice.</p></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4"><p class="font-body-sm text-body-sm text-surface-variant">© 2025 RealEstate Inc. All rights reserved.</p><div class="flex items-center gap-6"><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="terms-and-privacy" href="#">Terms</a><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="terms-and-privacy" href="#">Privacy</a><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="contact" href="#">Contact Us</a></div></div></div></footer>
+
+
+
+
+
+</body></html>

@@ -1,0 +1,473 @@
+================================================================================
+                        REALESTATE MARKETPLACE PLATFORM
+                   Complete Project Documentation & Client Guide
+================================================================================
+
+1. PROJECT OVERVIEW
+--------------------------------------------------------------------------------
+RealEstate is a full-stack property marketplace web application where property
+owners can list homes for SALE or RENT, and buyers/tenants can browse verified
+properties, save favorites, and contact property owners directly with ZERO
+brokerage fees.
+
+Every newly submitted listing (and every edit or photo change to an approved
+listing) goes through an Admin Verification workflow before becoming publicly
+visible. All user accounts are verified via Email OTP during signup, and all
+inquiries are delivered straight to the property owner's email inbox.
+
+Core Value Proposition:
+- Direct Owner-to-Buyer/Tenant communication (0% middleman commission).
+- Verified Email Accounts (6-digit Email OTP verification before account creation).
+- Verified Property Listings (Admin Approval / Decline with mandatory reason).
+- Direct Email Inquiries (Authenticated users only, locked sender identity).
+- 100% Self-Contained Image Storage (images stored as LONGBLOB inside MySQL).
+
+
+2. TECH STACK
+--------------------------------------------------------------------------------
+Frontend (client/):
+- React.js 19
+- Vite 8 (fast dev server & production bundler)
+- Tailwind CSS v4 (responsive modern UI design system)
+- React Router v7 (client-side routing & protected/admin routes)
+- Axios (API client with automatic JWT token attachment)
+- Lucide React & Google Material Symbols (icons)
+
+Backend (server/):
+- Node.js + Express.js 4 (REST API)
+- MySQL 8.0 with mysql2/promise (connection pool & parameterized queries)
+- JSON Web Token / JWT (7-day authentication tokens)
+- bcryptjs (password & OTP hashing)
+- Nodemailer (Gmail App Password SMTP for OTP, inquiries & admin status emails)
+- Multer (memory storage for multi-image upload into MySQL LONGBLOB)
+- CORS & dotenv (security & environment configuration)
+
+
+3. USER ROLES & PERMISSIONS
+--------------------------------------------------------------------------------
+1. Guest (Not Logged In)
+   - Browse verified Sale listings (/) and Rent listings (/rent)
+   - Search properties by city, locality, or address
+   - View full details & photo gallery of approved listings
+   - Cannot save favorites, create listings, or send inquiries
+
+2. Registered User (Buyer / Seller)
+   - Verified via 6-digit Email OTP at signup
+   - All Guest permissions
+   - Save / remove favorite properties (/saved)
+   - Send direct email inquiries to property owners (name & email auto-filled
+     and locked from their logged-in account)
+   - Create, edit, archive, restore, and delete their own property listings
+   - Track listing status (Draft, Pending Review, Published, Declined, Archived),
+     admin decline reason, views, and inquiry counts in My Listings (/profile)
+
+3. Administrator (role = 'admin')
+   - Created securely via CLI script (server/scripts/createAdmin.js);
+     public signup can NEVER create an admin account
+   - Access to protected Admin Verification Dashboard (/admin)
+   - View platform stats (Pending, Approved, Declined, Total Users)
+   - Filter/search listings across Pending, Approved, Declined, and All tabs
+   - Preview unapproved/pending/declined listings before deciding
+   - Approve listings (makes them live + emails owner)
+   - Decline listings with mandatory reason (keeps them hidden + emails owner)
+
+
+4. KEY FEATURES & END-TO-END WORKFLOWS
+--------------------------------------------------------------------------------
+A. Email OTP Signup Flow
+   1. User submits the signup form (Full Name, Email, Password, Buyer/Seller role).
+   2. Backend validates input and checks if the email already exists in `users`.
+   3. Password and a random 6-digit OTP are BOTH hashed with bcrypt and stored
+      in a separate temporary `pending_signups` table (NOT in `users` yet).
+   4. Nodemailer sends the 6-digit OTP to the user's email inbox.
+   5. Frontend displays the OTP verification screen with:
+      - 5-minute expiry countdown timer
+      - Maximum 5 wrong attempts (pending row is deleted on the 5th wrong try)
+      - Resend OTP button with 60-second cooldown
+   6. The account is inserted into the `users` table ONLY after the correct OTP
+      is entered. The pending record is deleted, JWT token is issued, and the
+      user is signed in automatically and redirected to the Home page.
+   7. Unverified direct registration (`POST /api/auth/register`) has been removed.
+   8. Existing users continue logging in normally via email & password.
+
+B. Marketplace Browsing (Home & Rent Pages)
+   - Home Page (/):
+     * Hero banner with live stats (active listings, community members, 0% fees)
+     * "Why Choose Us" feature section (Direct Owner Contact, Transparent Listings,
+       Saved Favorites)
+     * Buy / Rent toggle + location search bar
+     * Full-width responsive 3-column grid of APPROVED SALE properties
+     * Pagination (12 listings per page)
+   - Rent Page (/rent):
+     * Dedicated gradient header showing available rental count & median rent/mo
+     * Buy / Rent toggle + location search bar
+     * Full-width responsive 3-column grid of APPROVED RENT properties
+     * Quick "Email Owner" action, Furnished & Pets Allowed badges, Available date
+   - Only listings where `active = TRUE AND status = 'active'` appear publicly.
+   - Interactive maps and extra filter pills have been removed to keep the
+     discovery experience fast, simple, and clutter-free.
+
+C. Property Listing Creation & Editing (Multi-Step Flow)
+   - Step 1 (/add-listing): Enter the property address to create a draft listing.
+   - Step 2 (/edit-listing/:id): Add listing intent (Sale/Rent), property type,
+     price, bedrooms, bathrooms, parking, built-up area, lot size, year built,
+     HOA/maintenance, ownership tenure (Sale) or pets/furnished/availability (Rent),
+     description, amenities, and multi-photo upload (up to 10 photos per upload).
+   - Live Listing Strength score (out of 100) and live preview card on the side.
+   - Save Draft keeps the listing private in `draft` status.
+   - Clicking "Submit for Verification" sets `status = 'pending', active = FALSE`
+     (owners can NEVER publish directly without admin approval).
+   - Re-verification rule: If an owner edits ANY detail OR uploads/deletes a photo
+     on an already APPROVED listing, it automatically moves back to `pending`
+     and is hidden publicly until re-approved by an admin.
+   - Archive/Restore protection: Archiving and restoring an unapproved or declined
+     listing never bypasses admin approval.
+
+D. Property Detail Page & Direct Owner Inquiry (/view-listing/:id)
+   - Photo gallery with slider and fullscreen lightbox modal.
+   - Key property specs, estimated monthly EMI calculator (for Sale listings),
+     description, amenities, and address/neighborhood section.
+   - Save to Favorites & Share Listing buttons.
+   - View count increments for public non-owner, non-admin visitors.
+   - Direct Contact Owner Card:
+     * Guests see a "Sign in to contact owner" card (redirects back after login).
+     * Owners see an "Edit Listing" shortcut instead of the contact form.
+     * Logged-in non-owners can send a message with optional phone number and
+       preferred tour window (Sat Morning, Sat Afternoon, Sun Morning, Weekday Evening).
+     * Sender's Full Name and Email are auto-filled and LOCKED (read-only on UI
+       and enforced from MySQL `users` table on the backend — cannot be spoofed).
+     * Email-first delivery: Nodemailer sends the inquiry directly to the owner's
+       email with `Reply-To` set to the sender's email. If email delivery fails,
+       an error is shown and the inquiry is NOT saved to the database.
+     * 60-second rate limit per user after each successful inquiry.
+   - Verification Status Banners: Pending, Declined (with reason), and Draft
+     listings display clear status banners (visible only to owner and admin).
+
+E. User Dashboard (/profile) & Saved Properties (/saved)
+   - /profile ("My Listings"):
+     * Overview card with user profile, role badge, and live stats
+       (Active Live, Pending Review, Inquiries Received, Total Views)
+     * Tabs: All Listings, Published, Pending, Declined, Drafts, Archived
+     * Search across own listings
+     * Displays admin Decline Reason directly on declined cards with Edit & Resubmit
+     * Actions: View, Edit, Archive/Restore, Delete (with confirmation modal)
+   - /saved ("Saved Properties"):
+     * Grid of all bookmarked properties with quick unsave toggle.
+
+F. Admin Verification Dashboard (/admin)
+   - Protected by both frontend `AdminRoute` and backend `adminMiddleware`
+     (which checks `users.role === 'admin'` directly from MySQL on every call).
+   - Stat cards: Pending Review, Approved Live, Declined, Total Users.
+   - Tabs: Pending Review, Approved, Declined, All Listings + search by title,
+     address, or owner email.
+   - Each listing card shows thumbnail, status badge, sale/rent badge, price,
+     address, specs, photo count, owner avatar/name/email, and decline reason.
+   - Actions:
+     * Preview (opens full property detail page even while pending/declined)
+     * Approve -> sets `status = 'active', active = TRUE`, clears previous
+       decline reason, records `reviewed_by` & `reviewed_at`, sends approval email
+     * Decline -> opens modal requiring a MANDATORY reason (min 5 characters),
+       sets `status = 'declined', active = FALSE`, saves reason, records reviewer
+       & timestamp, sends decline email with the reason to the owner
+
+G. Image Storage (100% MySQL LONGBLOB)
+   - Property photos are NOT uploaded to S3/Cloudinary/third-party storage.
+   - Multer buffers files in memory and stores raw binaries directly in MySQL's
+     `listing_images.image_data` (LONGBLOB) table.
+   - `GET /api/images/:id` streams the image binary with proper `Content-Type`
+     and 24-hour HTTP caching.
+   - Deleting a listing cascades and deletes all its stored images automatically.
+
+
+5. DATABASE SCHEMA (MySQL 8.0 - Database: real_estate_db)
+--------------------------------------------------------------------------------
+1. `users`
+   - id (INT, PK, AI)
+   - full_name / name (VARCHAR(100))
+   - email (VARCHAR(100), UNIQUE, NOT NULL)
+   - password (VARCHAR(255), bcrypt hash)
+   - profile_image / avatar (VARCHAR(255))
+   - role (ENUM: 'buyer', 'seller', 'admin', default 'buyer')
+   - phone (VARCHAR(20), nullable)
+   - city (VARCHAR(100), nullable)
+   - created_at / createdAt / updatedAt
+
+2. `pending_signups` (Temporary OTP Verification Table)
+   - id (INT, PK, AI)
+   - full_name (VARCHAR(100), NOT NULL)
+   - email (VARCHAR(100), UNIQUE, NOT NULL)
+   - password_hash (VARCHAR(255), bcrypt hash)
+   - role (ENUM: 'buyer', 'seller', default 'buyer')
+   - city (VARCHAR(100), nullable)
+   - otp_hash (VARCHAR(255), bcrypt hash)
+   - attempts (INT, default 0, max 5)
+   - expires_at (DATETIME, indexed, 5-minute TTL)
+   - last_sent_at (DATETIME, 60-second resend cooldown)
+   - created_at (TIMESTAMP)
+
+3. `listings`
+   - id (INT, PK, AI)
+   - user_id (INT, FK -> users.id ON DELETE CASCADE)
+   - created_by, full_name, profile_image (owner snapshot metadata)
+   - title (VARCHAR(255))
+   - address (VARCHAR(255), UNIQUE, NOT NULL)
+   - type (ENUM: 'sale', 'rent')
+   - property_type (VARCHAR(100))
+   - price (DECIMAL(12,2))
+   - bedroom, bathroom, parking, built_in (INT), year_built (YEAR)
+   - lot_size, area, hoa (DECIMAL(10,2)), hoa_fee (DECIMAL(12,2))
+   - ownership_tenure (VARCHAR(50))
+   - pets_allowed, furnished (BOOLEAN), available_from (DATE)
+   - amenities (JSON), description (TEXT)
+   - active (BOOLEAN, default FALSE)
+   - status (ENUM: 'active', 'draft', 'pending', 'declined', 'archived')
+   - rejection_reason (TEXT, nullable)
+   - reviewed_by (INT, nullable - admin user ID)
+   - reviewed_at (DATETIME, nullable)
+   - view_count (INT, default 0)
+   - created_at (TIMESTAMP)
+
+4. `listing_images`
+   - id (INT, PK, AI)
+   - listing_id (INT, FK -> listings.id ON DELETE CASCADE)
+   - image_data (LONGBLOB, NOT NULL)
+   - mime_type (VARCHAR(50))
+   - file_name (VARCHAR(255))
+   - created_at (TIMESTAMP)
+
+5. `favorites`
+   - id (INT, PK, AI)
+   - user_id (INT, FK -> users.id ON DELETE CASCADE)
+   - listing_id (INT, FK -> listings.id ON DELETE CASCADE)
+   - UNIQUE(user_id, listing_id)
+   - created_at (TIMESTAMP)
+
+6. `inquiries`
+   - id (INT, PK, AI)
+   - listing_id (INT, FK -> listings.id ON DELETE CASCADE)
+   - sender_user_id (INT, FK -> users.id ON DELETE SET NULL)
+   - name, email, phone, message, tour_window
+   - created_at (TIMESTAMP), read_at (TIMESTAMP, nullable)
+
+
+6. API ENDPOINTS OVERVIEW
+--------------------------------------------------------------------------------
+Health Check:
+- GET    /api/health                        -> Server status check
+
+Authentication (/api/auth):
+- POST   /api/auth/register/send-otp        -> Validate signup & email 6-digit OTP
+- POST   /api/auth/register/verify-otp      -> Verify OTP & create user + return JWT
+- POST   /api/auth/register/resend-otp      -> Resend OTP (60s cooldown)
+- POST   /api/auth/login                    -> Login existing user & return JWT
+- GET    /api/auth/me                       -> Get logged-in user profile [Auth]
+
+Listings (/api/listings):
+- GET    /api/listings                      -> Public approved listings (search/pagination)
+- GET    /api/listings/user/my-listings     -> Current user's listings [Auth]
+- GET    /api/listings/:id                  -> Listing detail (unapproved: owner/admin only)
+- POST   /api/listings                      -> Create draft listing with address [Auth]
+- PUT    /api/listings/:id                  -> Save draft / submit for review [Owner]
+- PUT    /api/listings/:id/archive          -> Archive or safely restore listing [Owner]
+- DELETE /api/listings/:id                  -> Delete listing + cascade images [Owner]
+
+Images (/api/images):
+- POST   /api/images/upload/:listingId      -> Upload up to 10 images to MySQL [Owner]
+- GET    /api/images/:id                    -> Stream raw image binary from MySQL
+- GET    /api/images/listing/:listingId     -> List image metadata for a listing
+- DELETE /api/images/:id                    -> Delete image [Owner]
+
+Favorites (/api/favorites):
+- GET    /api/favorites                     -> Get user's saved properties [Auth]
+- GET    /api/favorites/ids                 -> Get user's saved listing IDs [Auth]
+- POST   /api/favorites/:listingId          -> Toggle save/unsave favorite [Auth]
+
+Inquiries (/api/listings/:id/inquiries):
+- POST   /api/listings/:id/inquiries        -> Email owner & save inquiry [Auth]
+- GET    /api/listings/:id/inquiries        -> View received inquiries [Owner]
+
+Stats (/api/stats):
+- GET    /api/stats/public                  -> Public listing counts & median rent
+- GET    /api/stats/user                    -> User dashboard metrics [Auth]
+
+Admin (/api/admin - ALL require Auth + Admin Role verified from MySQL):
+- GET    /api/admin/stats                   -> Pending, approved, declined, users counts
+- GET    /api/admin/listings                -> Filter/search listings for moderation
+- PATCH  /api/admin/listings/:id/approve    -> Approve listing + email owner
+- PATCH  /api/admin/listings/:id/decline    -> Decline with mandatory reason + email owner
+
+
+7. FOLDER STRUCTURE
+--------------------------------------------------------------------------------
+real-estate-mern/
+├── client/                          (React + Vite frontend)
+│   ├── index.html
+│   ├── package.json
+│   ├── vite.config.js
+│   └── src/
+│       ├── App.jsx                  (All routes including /admin)
+│       ├── main.jsx
+│       ├── index.css                (Tailwind CSS v4 theme tokens)
+│       ├── context/AuthContext.jsx  (Auth state, OTP signup, login, logout)
+│       ├── services/api.js          (Axios instance with JWT interceptor)
+│       ├── lib/formatters.js        (INR currency, area, EMI, timeAgo helpers)
+│       ├── pages/
+│       │   ├── Home.jsx             (Hero, Why Choose Us, Sale listings grid)
+│       │   ├── Rent.jsx             (Rental stats header, Rent listings grid)
+│       │   ├── SignIn.jsx           (Login page with redirect-back support)
+│       │   ├── SignUp.jsx           (Signup form + 6-digit Email OTP screen)
+│       │   ├── AddListing.jsx       (Step 1: Property address entry)
+│       │   ├── EditListing.jsx      (Step 2: Full details, photos & submit)
+│       │   ├── ViewListing.jsx      (Details, gallery, EMI, direct owner email)
+│       │   ├── Profile.jsx          (My Listings dashboard with status tabs)
+│       │   ├── SavedProperties.jsx  (Bookmarked properties grid)
+│       │   └── AdminDashboard.jsx   (Admin verification & moderation console)
+│       └── components/
+│           ├── Navbar.jsx           (Role-aware nav with Admin Panel link)
+│           ├── Footer.jsx
+│           ├── AuthLayout.jsx
+│           ├── FilterBar.jsx        (Buy/Rent toggle + search bar)
+│           ├── ListingGridView.jsx  (3-column listing grid + pagination)
+│           ├── PropertyCard.jsx     (Property preview card + favorite button)
+│           ├── Pagination.jsx
+│           ├── WizardHeader.jsx
+│           ├── ProtectedRoute.jsx   (Auth guard)
+│           ├── AdminRoute.jsx       (Admin role guard)
+│           └── ui/                  (Avatar, EmptyState, FormField, Modal,
+│                                     SkeletonCard, StatusBadge, Stepper, Toast)
+│
+├── server/                          (Node.js + Express + MySQL backend)
+│   ├── server.js                    (App entry point & route mounting)
+│   ├── package.json
+│   ├── .env                         (Local secrets - DO NOT commit/share)
+│   ├── .env.example                 (Template env variables)
+│   ├── config/db.js                 (MySQL connection pool)
+│   ├── middleware/
+│   │   ├── authMiddleware.js        (JWT + optional auth + DB admin check)
+│   │   └── uploadMiddleware.js      (Multer memory storage)
+│   ├── utils/sendEmail.js           (Nodemailer: OTP, inquiry, admin status emails)
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── listingController.js
+│   │   ├── imageController.js
+│   │   ├── favoriteController.js
+│   │   ├── inquiryController.js
+│   │   ├── statsController.js
+│   │   └── adminController.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── listingRoutes.js
+│   │   ├── imageRoutes.js
+│   │   ├── favoriteRoutes.js
+│   │   ├── inquiryRoutes.js
+│   │   ├── statsRoutes.js
+│   │   └── adminRoutes.js
+│   └── scripts/
+│       ├── initDb.js                (Safe table creation & schema migrations)
+│       ├── seed.js                  (Sample seller & 6 Bengaluru listings)
+│       └── createAdmin.js           (CLI tool to promote/create admin user)
+│
+├── PROJECT_EXPLANATION.txt          (This document)
+├── README.md
+└── NOTES.md
+
+
+8. SECURITY HIGHLIGHTS (GREAT POINTS TO TELL THE CLIENT)
+--------------------------------------------------------------------------------
+- Passwords and OTP codes are hashed with bcrypt before database storage.
+- OTPs expire in 5 minutes, allow max 5 wrong attempts, and have a 60s resend
+  cooldown.
+- Unverified signup endpoint (`POST /api/auth/register`) is completely removed.
+- Parameterized SQL queries (`?` placeholders) prevent SQL injection everywhere.
+- All HTML interpolated into emails is escaped to prevent email HTML injection.
+- Admin privileges cannot be obtained through public signup and are verified
+  against the live MySQL `users` table on every `/api/admin/*` request.
+- Inquiry sender name and email are locked to the authenticated user's account
+  on both frontend and backend (no identity spoofing).
+- Inquiry emails are sent BEFORE saving to the database (no phantom inquiries).
+- Owners cannot bypass admin verification via direct API calls, editing approved
+  listings, changing photos on approved listings, or archiving/restoring.
+- Rate limiting protects OTP requests (60s) and owner inquiries (60s per user).
+- Secrets & Gmail App Passwords live strictly in `server/.env` (never hardcoded).
+
+
+9. ENVIRONMENT VARIABLES (server/.env)
+--------------------------------------------------------------------------------
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=<your_mysql_password>
+DB_NAME=real_estate_db
+JWT_SECRET=<strong_random_secret_min_32_chars>
+PORT=5000
+CLIENT_URL=http://localhost:5173
+EMAIL_USER=<your_gmail_address@gmail.com>
+EMAIL_PASS=<your_16_char_gmail_app_password>
+EMAIL_FROM="RealEstate <your_gmail_address@gmail.com>"
+
+
+10. HOW TO RUN THE PROJECT
+--------------------------------------------------------------------------------
+1. Initialize Database (first time or after schema updates):
+   cd server
+   npm run init-db
+
+2. (Optional) Seed Sample Data (6 Bengaluru listings + sample seller account):
+   cd server
+   npm run seed
+
+3. Create or Promote an Admin Account:
+   - Promote an existing user:
+     cd server
+     node scripts/createAdmin.js --email <existing_user_email>
+   - Create a brand-new admin user:
+     cd server
+     node scripts/createAdmin.js --email <admin_email> --password <min_8_chars> --name "Site Admin"
+
+4. Start Backend Server (http://localhost:5000):
+   cd server
+   npm install
+   npm run dev
+
+5. Start Frontend Client (http://localhost:5173):
+   cd client
+   npm install
+   npm run dev
+
+
+11. QUICK CLIENT DEMO SCRIPT (SUGGESTED ORDER)
+--------------------------------------------------------------------------------
+1. Open Home (/) & Rent (/rent): Highlight clean modern UI, zero-brokerage
+   positioning, search bar, and live stats.
+2. Open Sign Up (/sign-up): Show the 6-digit Email OTP verification step,
+   5-minute timer, and resend cooldown (proves real verified users only).
+3. Log in & post a property (/add-listing -> /edit-listing): Show photo upload,
+   listing strength meter, and "Submit for Verification" (not live yet!).
+4. Open My Listings (/profile): Show the listing sitting safely under "Pending".
+5. Log in as Admin & open Admin Panel (/admin): Preview the pending property,
+   demonstrate Declining with a mandatory reason (owner gets email + sees reason),
+   then Approving (listing immediately goes live on Home/Rent + owner gets email).
+6. Edit an approved listing: Show it automatically returns to Pending Review for
+   re-verification so live data stays trustworthy.
+7. View a live listing (/view-listing/:id) from another logged-in account:
+   Show gallery, EMI calculator, Save Favorite, locked sender name/email, and
+   send a direct inquiry email to the owner's inbox.
+
+
+12. CURRENT SCOPE NOTES & FUTURE ENHANCEMENTS
+--------------------------------------------------------------------------------
+Currently intentionally marked "Coming Soon" in the UI:
+- Agent Finder directory
+- Continue with Google (OAuth login)
+- Account Settings page
+
+Good future upgrades (Phase 2 ideas for client):
+- Dedicated Admin Users management & analytics charts
+- In-app notifications / real-time chat between buyers and owners
+- Re-introducing advanced filters (price range, BHK, property type) if needed
+- Cloud image storage / CDN (e.g., S3 or Cloudinary) if scaling to very high traffic
+- Forgot Password / Email Password Reset flow
+
+================================================================================
+                         END OF PROJECT DOCUMENTATION
+================================================================================

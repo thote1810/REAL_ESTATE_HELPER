@@ -1,0 +1,533 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface-variant": "#494454", "secondary-fixed": "#e7deff", "outline-variant": "#cac3d7", "primary": "#663ad7", "surface-container": "#eceef0", "surface-bright": "#f7f9fb", "surface-container-low": "#f2f4f6", "on-error-container": "#93000a", "on-secondary-fixed": "#1f005f", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#cdbdff", "primary-fixed-dim": "#cdbdff", "on-primary-fixed-variant": "#501ac1", "on-primary-container": "#fffcff", "surface-variant": "#e0e3e5", "surface": "#f7f9fb", "inverse-surface": "#2d3133", "error-container": "#ffdad6", "tertiary-fixed-dim": "#ffb95f", "tertiary-container": "#a46800", "on-tertiary": "#ffffff", "on-secondary-container": "#fffbff", "on-tertiary-fixed": "#2a1700", "secondary-container": "#7d57f1", "error": "#ba1a1a", "on-primary": "#ffffff", "outline": "#7a7486", "tertiary": "#835200", "on-secondary": "#ffffff", "on-error": "#ffffff", "tertiary-fixed": "#ffddb8", "on-tertiary-container": "#fffdff", "secondary": "#643ad7", "primary-container": "#7f57f1", "surface-container-highest": "#e0e3e5", "background": "#f7f9fb", "on-tertiary-fixed-variant": "#653e00", "on-secondary-fixed-variant": "#4e1bc1", "surface-dim": "#d8dadc", "surface-container-high": "#e6e8ea", "inverse-on-surface": "#eff1f3", "on-primary-fixed": "#20005e", "surface-tint": "#683dd9", "on-background": "#191c1e", "on-surface": "#191c1e", "primary-fixed": "#e8ddff", "inverse-primary": "#cdbdff" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "margin": "2rem", "space-md": "1rem", "gutter-mobile": "1rem", "gutter": "1.5rem", "space-lg": "1.5rem", "space-xl": "2.5rem", "margin-mobile": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem" }, fontFamily: { "label-md": ["Inter"], "headline-xl": ["Inter"], "body-md": ["Inter"], "body-sm": ["Inter"], "headline-md": ["Inter"], "display-hero-mobile": ["Inter"], "display-hero": ["Inter"], "label-caps": ["Inter"], "headline-sm": ["Inter"], "body-lg": ["Inter"], "headline-xl-mobile": ["Inter"], "label-sm": ["Inter"], "headline-lg": ["Inter"] }, fontSize: { "label-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "600" }], "headline-xl": ["40px", { lineHeight: "48px", letterSpacing: "-0.025em", fontWeight: "700" }], "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }], "body-sm": ["12px", { lineHeight: "16px", letterSpacing: "0em", fontWeight: "400" }], "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "-0.015em", fontWeight: "600" }], "display-hero-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.025em", fontWeight: "800" }], "display-hero": ["56px", { lineHeight: "64px", letterSpacing: "-0.03em", fontWeight: "800" }], "label-caps": ["11px", { lineHeight: "16px", letterSpacing: "0.08em", fontWeight: "700" }], "headline-sm": ["18px", { lineHeight: "24px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" }], "headline-xl-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }], "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 h-20 bg-surface-container-lowest/90 backdrop-blur-md border-b border-surface-variant"><div class="w-full h-20 px-8 flex items-center justify-between"><div class="flex items-center gap-10"><nav class="hidden md:flex items-center gap-2" data-active-classes="bg-primary-fixed text-on-primary-fixed font-semibold rounded-full"><a class="px-4 py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-full font-label-md text-label-md" data-path="for-rent" href="#">For Rent</a><div class="flex items-center gap-1.5 px-4 py-2 text-outline cursor-not-allowed font-label-md text-label-md"><span>Agent Finder</span><span class="bg-tertiary-fixed text-on-tertiary-fixed px-2 py-0.5 rounded-full font-label-caps text-label-caps">Soon</span></div></nav></div><div class="flex items-center gap-4"><a class="hidden sm:inline-flex items-center justify-center bg-primary-container text-on-primary-container hover:bg-primary font-label-md text-label-md rounded-full px-5 py-2.5 shadow-sm transition-all" data-path="post-ad" href="#">+ Post Your Ad</a><div class="relative group"><button class="flex items-center focus:outline-none focus:ring-2 focus:ring-primary rounded-full" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIzDPH9L1OxPLmTZU22407UZAXghxUQd8BUj6Px8XctTBkO5VMv7E_IzSk1uzXIl1Fzw_IqKwetjO5zxeq0ux30nxFnX-mAuc6krSTx81AafhLf8MANN6F1dsQtvYjrHZZKJ9JfWihzfi7KGnQJdyDtiw3m3exi8Nq4IgLJTymW0InV6LPlbdf1F4DIAlivMDne7tMEKpSUkkN4NJCqjruyge114wZKHGzVhTMIyI"></button><div class="absolute right-0 top-full mt-2 w-52 bg-surface-container-lowest rounded-DEFAULT border border-surface-variant shadow-lg py-2 hidden group-hover:block hover:block z-50"><div class="px-4 py-2 border-b border-surface-variant"><p class="font-label-md text-label-md text-on-surface truncate">Account</p><p class="font-body-sm text-body-sm text-on-surface-variant truncate">user@realestate.com</p></div><a class="flex items-center px-4 py-2.5 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="my-listings" href="#">My Listings</a><a class="flex items-center px-4 py-2.5 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="add-listing" href="#">Add Listing</a><a class="flex items-center px-4 py-2.5 font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="account-settings" href="#">Account Settings</a><div class="my-1 border-t border-surface-variant"></div></div></div></div></div></header><main class="w-full pt-20 min-h-screen bg-surface"><div class="flex flex-col w-full">
+<!-- Multi-Step Header & Progress Tracker -->
+<section class="w-full bg-surface-container-lowest shadow-sm">
+<div class="max-w-7xl mx-auto px-6 lg:px-8 py-6">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4">
+<div>
+<span class="font-label-caps text-label-caps uppercase text-primary tracking-widest">Listing Pipeline • MLS ID #TX-89240</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mt-1">Add / Edit Residence Listing</h1>
+</div>
+<div class="flex items-center gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> Auto-saved 42s ago
+          </span>
+<a class="inline-flex items-center justify-center px-4 py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-variant font-label-md text-label-md transition-colors" data-path="my-listings" href="#">
+            Exit Wizard
+          </a>
+</div>
+</div>
+<!-- Step Indicator Bar -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-3 pt-2">
+<!-- Step 1: Completed -->
+<div class="flex items-center gap-3 p-3 rounded-xl bg-surface-container-low transition-all">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-sm text-label-sm shadow-sm">
+<span class="material-symbols-outlined text-base">check</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-caps text-label-caps text-secondary uppercase">Step 1 • Completed</p>
+<p class="font-label-md text-label-md text-on-surface truncate">Property Location</p>
+</div>
+</div>
+<!-- Step 2: Active -->
+<div class="flex items-center gap-3 p-3 rounded-xl bg-primary-fixed/40 transition-all shadow-sm">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm font-bold shadow-md">
+            2
+          </div>
+<div class="min-w-0">
+<p class="font-label-caps text-label-caps text-primary uppercase font-bold">Step 2 • Active</p>
+<p class="font-label-md text-label-md text-on-primary-fixed font-bold truncate">Details &amp; Pricing</p>
+</div>
+</div>
+<!-- Step 3: Upcoming -->
+<div class="flex items-center gap-3 p-3 rounded-xl bg-surface-container opacity-60">
+<div class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-label-sm text-label-sm">
+            3
+          </div>
+<div class="min-w-0">
+<p class="font-label-caps text-label-caps text-outline uppercase">Step 3</p>
+<p class="font-label-md text-label-md text-on-surface-variant truncate">Amenities &amp; HOA</p>
+</div>
+</div>
+<!-- Step 4: Upcoming -->
+<div class="flex items-center gap-3 p-3 rounded-xl bg-surface-container opacity-60">
+<div class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-label-sm text-label-sm">
+            4
+          </div>
+<div class="min-w-0">
+<p class="font-label-caps text-label-caps text-outline uppercase">Step 4</p>
+<p class="font-label-md text-label-md text-on-surface-variant truncate">Review &amp; Schedule</p>
+</div>
+</div>
+</div>
+<!-- Segmented Micro Progress Line -->
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden mt-4">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 50%;"></div>
+</div>
+</div>
+</section>
+<!-- Workspace Canvas -->
+<div class="max-w-7xl mx-auto px-6 lg:px-8 py-10 w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Main Comprehensive Property Form (8 Cols) -->
+<form class="lg:col-span-8 flex flex-col gap-8" id="listing-form" onsubmit="event.preventDefault(); showPublishModal();">
+<!-- Location Verified Banner -->
+<div class="rounded-2xl p-4 bg-surface-container-low shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-start sm:items-center gap-3.5">
+<div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div><div class="flex items-center gap-2"><span class="font-label-caps text-label-caps uppercase text-primary font-bold">Location Verified ✓</span><span class="font-body-sm text-body-sm text-outline">• BBMP Khata &amp; Karnataka Bhoomi Cadastral Database</span></div><p class="font-label-md text-label-md text-on-surface mt-0.5">742 Palm Grove, Indiranagar, Bengaluru, Karnataka 560038</p><p class="font-body-sm text-body-sm text-on-surface-variant font-mono">Coords: 12.9784° N, 77.6408° E</p></div>
+</div>
+<button class="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors" type="button">
+<span class="material-symbols-outlined text-sm">edit_location</span>
+            Edit Location
+          </button>
+</div>
+<!-- Section 1: Listing Intent & Category -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 lg:p-8 shadow-sm flex flex-col gap-6">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Listing Intent &amp; Category</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select the transaction protocol and underlying architectural typology.</p>
+</div>
+<!-- Radio Pill Switcher -->
+<div class="inline-flex p-1 bg-surface-container rounded-full shrink-0" role="radiogroup">
+<button class="px-5 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all" id="tab-sale" onclick="selectListingType('sale')" type="button">
+                For Sale
+              </button>
+<button class="px-5 py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" id="tab-rent" onclick="selectListingType('rent')" type="button">
+                For Rent
+              </button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<!-- Property Type Dropdown -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant" for="property-type">Property Classification</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-lowest rounded-xl px-4 py-3 font-label-md text-label-md text-on-surface shadow-sm focus:outline-none focus:ring-2 focus:ring-primary pr-10 cursor-pointer" id="property-type">
+<option selected="">Single Family Residence</option>
+<option>Condominium</option>
+<option>Townhouse</option>
+<option>Multi-Family</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Ownership Status -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant" for="ownership">Ownership Tenure</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-lowest rounded-xl px-4 py-3 font-label-md text-label-md text-on-surface shadow-sm focus:outline-none focus:ring-2 focus:ring-primary pr-10 cursor-pointer" id="ownership">
+<option selected="">Fee Simple (Freehold)</option>
+<option>Condominium Regime</option>
+<option>Leasehold</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Financials & Architectural Specs Grid -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 lg:p-8 shadow-sm flex flex-col gap-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Financials &amp; Structural Metric Grid</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Verified specifications synchronizing across regional multiple listing records.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Price Input -->
+<div class="flex flex-col gap-1 sm:col-span-2">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant" for="listing-price">Listing Price (₹)</label>
+<div class="relative flex items-center">
+<span class="absolute left-4 font-headline-sm text-headline-sm text-primary font-bold">₹</span>
+<input class="w-full bg-surface-container-low rounded-xl pl-9 pr-4 py-3 font-headline-sm text-headline-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary font-bold shadow-inner" id="listing-price" placeholder="0" type="text" value="4,50,00,000">
+</div>
+</div>
+<!-- HOA Dues -->
+<div class="flex flex-col gap-1 sm:col-span-2">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant" for="hoa-dues">HOA Dues (₹/MO)</label>
+<input class="w-full bg-surface-container-low rounded-xl px-4 py-3 font-label-md text-label-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="hoa-dues" type="text" value="₹65 / month">
+</div>
+<!-- Bedrooms -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant" for="bedrooms">Bedrooms</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-3 py-1.5 justify-between">
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-on-surface hover:text-primary transition-colors text-lg font-bold shadow-sm" type="button">-</button>
+<input class="w-12 text-center bg-transparent font-headline-sm text-headline-sm text-on-surface font-bold focus:outline-none" id="bedrooms" type="number" value="4">
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-on-surface hover:text-primary transition-colors text-lg font-bold shadow-sm" type="button">+</button>
+</div>
+</div>
+<!-- Bathrooms -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant" for="bathrooms">Bathrooms</label>
+<input class="w-full bg-surface-container-low rounded-xl px-4 py-3 font-headline-sm text-headline-sm text-on-surface font-bold text-center focus:outline-none focus:ring-2 focus:ring-primary" id="bathrooms" type="text" value="3.5">
+</div>
+<!-- Year Built -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant" for="year-built">Year Built</label>
+<input class="w-full bg-surface-container-low rounded-xl px-4 py-3 font-label-md text-label-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="year-built" type="text" value="2021">
+</div>
+<!-- Total Living Area -->
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant" for="living-area">Total Living Area (Sqft)</label>
+<input class="w-full bg-surface-container-low rounded-xl px-4 py-3 font-label-md text-label-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="living-area" type="text" value="2,850 sqft">
+</div>
+<!-- Garage / Parking -->
+<div class="flex flex-col gap-1 sm:col-span-2">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant" for="garage">Garage / Parking</label>
+<input class="w-full bg-surface-container-low rounded-xl px-4 py-3 font-label-md text-label-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="garage" type="text" value="2 Cars, Attached">
+</div>
+<!-- Lot Size -->
+<div class="flex flex-col gap-1 sm:col-span-2">
+<label class="font-label-caps text-label-caps uppercase text-on-surface-variant" for="lot-size">Lot Size (Acres / Sqft)</label>
+<input class="w-full bg-surface-container-low rounded-xl px-4 py-3 font-label-md text-label-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="lot-size" type="text" value="0.24 Acres (10,454 sqft)">
+</div>
+</div>
+</div>
+<!-- Section 3: Rich Property Description -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 lg:p-8 shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Architectural &amp; Lifestyle Narrative</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Craft an engaging overview detailing spatial qualities, light, and designer fixtures.</p>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-mono px-3 py-1 bg-surface-container rounded-full" id="char-counter">240 / 2,000 characters</span>
+</div>
+<div class="relative">
+<textarea class="w-full bg-surface-container-low rounded-2xl p-4 font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary leading-relaxed resize-none" id="listing-description" oninput="updateCharCount(this)" rows="5">Stunning contemporary sanctuary bathed in natural daylight with an expansive open floorplan. Features a custom chef's kitchen with waterfall quartz island, high-efficiency solar panel array, and a pristine landscaped private garden with native flora.</textarea>
+</div>
+<div class="flex flex-wrap items-center gap-2 pt-1">
+<span class="font-label-caps text-label-caps uppercase text-outline mr-2">Quick Tags:</span>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors" type="button">+ Heated Pool</button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors" type="button">+ EV Charger</button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors" type="button">+ Wine Cellar</button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors" type="button">+ Smart Home</button>
+</div>
+</div>
+<!-- Section 4: High-Resolution Photos & Media -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 lg:p-8 shadow-sm flex flex-col gap-6">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Gallery &amp; Asset Management</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Drag to reorder hierarchy. The primary card serves as the hero across marketplace feeds.</p>
+</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm">photo_library</span> 4 of 30 Photos
+            </span>
+</div>
+<!-- Drag and Drop Zone -->
+<div class="rounded-2xl p-8 bg-surface-container-low/70 flex flex-col items-center justify-center text-center group cursor-pointer hover:bg-surface-container-low transition-all">
+<div class="w-14 h-14 rounded-full bg-surface-container-lowest shadow-sm flex items-center justify-center text-primary mb-3 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl">cloud_upload</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface">Drag high-resolution photos here or <span class="text-primary underline underline-offset-4">browse computer</span></p>
+<p class="font-body-sm text-body-sm text-outline mt-1">PNG, JPG, or WEBP up to 20MB each. 4K minimum resolution suggested.</p>
+</div>
+<!-- Uploaded Photo Thumbnails Mosaic -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<!-- Thumbnail 1: Primary Cover -->
+<div class="group relative rounded-2xl overflow-hidden aspect-[4/3] bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Stunning exterior elevation of modern luxury home with architectural exterior lighting, cedar accents, glass walls, and a manicured drought-tolerant lawn in Austin Texas during twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe-OskMposRi3D7WYdGTwcyy9ryInug0COikEKAtco_aaJRTmd24AiEI_g0FBpF0V_TtBKnccillfRr6HTlONHlzZku-QA9s-wwpjoISRnVAq1lqDaHEA0yNUzdYBB1gVK_omDIkTaMH6c6NyDtID5BlQXwsOY5dajjmLq4qm-iTbGinhTEuriSpeOdGx3DL4uW2OAcahvChpvIKQhSlilkCEyOSA42cTUOTxW9SM">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-black/20 opacity-90"></div>
+<!-- Badges & Controls -->
+<span class="absolute top-2.5 left-2.5 bg-primary text-on-primary px-2.5 py-0.5 rounded-full font-label-caps text-label-caps uppercase tracking-wider shadow-sm">
+                Primary Cover
+              </span>
+<div class="absolute top-2.5 right-2.5 flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-7 h-7 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center hover:text-error transition-colors shadow-sm" title="Delete photo" type="button">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-surface-container-lowest font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">drag_indicator</span> Front Elevation</span>
+<span class="font-mono text-xs opacity-75">3.4 MB</span>
+</div>
+</div>
+<!-- Thumbnail 2 -->
+<div class="group relative rounded-2xl overflow-hidden aspect-[4/3] bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Expansive open-concept chef kitchen with an enormous marble waterfall island, natural walnut custom cabinetry, and integrated brass designer pendant lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6VuZynrqIOxUz0d6Nia51HQR9qZKYSi1bnI1Momt8rPczQAaO2-1eNt5gnGUMCG5if6_XAfuzBdepCPkVxhAvFIQlHXRpi6vtu3iPSsIh8vTdPMiDtuBePpd1jRb3QVI2reU0NXCXODB66EI9zEobBl9p77m-ipNFMlBbfToujE9Lu-SakC0WDwZOz5WxsYQDAaXwMmeUKc7A_mBRQ7jVmRFos99Qwt4KN-hopHY">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-black/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute top-2.5 right-2.5 flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-7 h-7 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center hover:text-primary transition-colors shadow-sm" title="Set as primary" type="button">
+<span class="material-symbols-outlined text-sm">star</span>
+</button>
+<button class="w-7 h-7 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center hover:text-error transition-colors shadow-sm" title="Delete photo" type="button">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-surface-container-lowest font-label-sm text-label-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">drag_indicator</span> Kitchen</span>
+<span class="font-mono text-xs opacity-75">2.8 MB</span>
+</div>
+</div>
+<!-- Thumbnail 3 -->
+<div class="group relative rounded-2xl overflow-hidden aspect-[4/3] bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Sunlit minimalist living room with double-height vaulted ceiling, floor to ceiling black frame windows, contemporary linen sofa, and view to green outdoor patio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAXv9qRNOUKJfwo3jIEAOC43nAGn-gvTCm49pjVKdLctyzt3ZDfhFqMO5iWZ28npaUGj2bfaEzdg0i548zFBWWOr52uo8ue8I9ViCCohO0F5SCWEvX1Q4uqpXaSTqA3_L-esOG3CBiE0ln_ZofwDRAdInopQaTtS_Po2Yhnf0AJbaV3H7ROVBe-lrOAdE-lgujNOsxUmp22nb1-SE7knnwTNCpo4a-FZk4Netaz0s">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-black/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute top-2.5 right-2.5 flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-7 h-7 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center hover:text-primary transition-colors shadow-sm" title="Set as primary" type="button">
+<span class="material-symbols-outlined text-sm">star</span>
+</button>
+<button class="w-7 h-7 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center hover:text-error transition-colors shadow-sm" title="Delete photo" type="button">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-surface-container-lowest font-label-sm text-label-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">drag_indicator</span> Living Area</span>
+<span class="font-mono text-xs opacity-75">4.1 MB</span>
+</div>
+</div>
+<!-- Thumbnail 4 -->
+<div class="group relative rounded-2xl overflow-hidden aspect-[4/3] bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Luxurious resort-style rectangular swimming pool in backyard with stone decking, lounge chairs, shade pergola, and illuminated ambient evening lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFfNbnQV6s6m4dXMRT4BAwJ9-L2ZbVs1DuXq1eckHTRbW-BCfSRafWd0X0inedA2v3r7xPHqFivKaVT_RYTyOVzz7T865Vbrn0a83q4KR-TMG7Eif6gLKDca96izxlBnKkeeKkakF3a02xfu8-4ojgkcZesraMcCTqw_FGfukTrqgNMf6RNi7MXmvLVVfHngjpJui0CMUbWmHi6FZo95erGZqXLpeQymDuOG1MTnM">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-black/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute top-2.5 right-2.5 flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-7 h-7 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center hover:text-primary transition-colors shadow-sm" title="Set as primary" type="button">
+<span class="material-symbols-outlined text-sm">star</span>
+</button>
+<button class="w-7 h-7 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center hover:text-error transition-colors shadow-sm" title="Delete photo" type="button">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-surface-container-lowest font-label-sm text-label-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">drag_indicator</span> Pool &amp; Patio</span>
+<span class="font-mono text-xs opacity-75">3.9 MB</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Bottom Action Bar -->
+<div class="sticky bottom-4 z-30 bg-surface-container-lowest/95 backdrop-blur-md rounded-2xl p-4 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-4 py-2 rounded-full hover:bg-surface-container transition-colors" data-path="for-sale" href="#">
+<span class="material-symbols-outlined text-base">arrow_back</span>
+              Previous Step
+            </a>
+<span class="text-outline hidden sm:inline">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant hidden sm:inline">All changes autosaved to cloud</span>
+</div>
+<div class="flex items-center gap-3 w-full sm:w-auto">
+<button class="flex-1 sm:flex-initial inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-surface-container text-primary font-label-md text-label-md hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors" onclick="notifyDraftSaved()" type="button">
+              Save Draft
+            </button>
+<button class="flex-1 sm:flex-initial inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container shadow-md transition-all" onclick="showPublishModal()" type="button">
+              Save &amp; Publish
+              <span class="material-symbols-outlined text-base ml-1.5">rocket_launch</span>
+</button>
+</div>
+</div>
+</form>
+<!-- Right Column: Live Diagnostic Preview & Spatial Health (4 Cols) -->
+<aside class="lg:col-span-4 flex flex-col gap-6">
+<!-- Live Listing Card Sneak Peek -->
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm">
+<div class="p-5 pb-3">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps uppercase text-primary font-bold">Buyer Feed Preview</span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span> Dynamic
+              </span>
+</div>
+</div>
+<div class="relative aspect-[16/10] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Modern architectural residence at dusk with warm glowing interior lights, cedar wood details, and sleek driveway in Austin Texas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCu3_2A5RHMN2hPIJ-GsUlyGxUwnslT_N3oZXe1-Ghx8FHvenkO61Axzg73qBItPi4aLtv2LNLou7HArgrdpcsMUvfn1QExl57aOyue-900UJFZYuCzNy4XRIeLyNatVPZHPsoQGuHjJT1CJK1ZXCXBhxAr3puIZUYbtdt1x4plm1qcH9b3h8Q9wKHuUjLolgpUMS-c8D0WVsX3VMeTBsi78Vm59WyFHjID8DY7rQ">
+<span class="absolute top-3 left-3 bg-inverse-surface/80 backdrop-blur-sm text-surface-container-lowest font-label-caps text-label-caps uppercase px-2.5 py-1 rounded-full">
+              For Sale
+            </span>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm text-primary flex items-center justify-center shadow-sm" type="button">
+<span class="material-symbols-outlined text-base">favorite</span>
+</button>
+</div>
+<div class="p-5 flex flex-col gap-3">
+<div>
+<div class="flex items-baseline justify-between">
+<p class="font-headline-md text-headline-md font-bold text-on-surface" id="preview-price">₹4.50 Cr</p>
+<span class="font-label-sm text-label-sm text-outline">₹15,789 / sqft</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface mt-0.5 truncate">742 Palm Grove</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Indiranagar • Bengaluru, KA 560038</p>
+</div>
+<!-- Spec Badges -->
+<div class="flex items-center justify-between py-3 bg-surface-container-low rounded-xl px-3 text-center">
+<div>
+<p class="font-label-md text-label-md text-on-surface">4</p>
+<p class="font-label-caps text-label-caps uppercase text-outline">Beds</p>
+</div>
+<div class="h-6 w-px bg-surface-variant"></div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">3.5</p>
+<p class="font-label-caps text-label-caps uppercase text-outline">Baths</p>
+</div>
+<div class="h-6 w-px bg-surface-variant"></div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">2,850</p>
+<p class="font-label-caps text-label-caps uppercase text-outline">Sqft</p>
+</div>
+<div class="h-6 w-px bg-surface-variant"></div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">2021</p>
+<p class="font-label-caps text-label-caps uppercase text-outline">Built</p>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 italic">
+              "Stunning contemporary sanctuary bathed in natural daylight with an expansive open floorplan..."
+            </p>
+</div>
+</div>
+<!-- Listing Completeness Gauge (Visual Richness / Inline SVG) -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Listing Strength</h3>
+<span class="font-label-caps text-label-caps uppercase bg-primary-fixed text-on-primary-fixed px-2.5 py-0.5 rounded-full font-bold">Strong</span>
+</div>
+<div class="flex items-center gap-5">
+<!-- Inline SVG Gauge Chart -->
+<div class="relative w-20 h-20 shrink-0">
+<svg class="w-full h-full transform -rotate-90" viewBox="0 0 36 36">
+<path class="text-surface-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-primary transition-all duration-1000 ease-out" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="88, 100" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">88%</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label-md text-label-md text-on-surface">Excellent Visibility Rating</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Adding a 3D Virtual Tour will elevate your rank to Top 5% in 78704.</p>
+</div>
+</div>
+<div class="space-y-2 pt-2">
+<div class="flex items-center justify-between text-body-sm">
+<span class="flex items-center gap-2 text-on-surface"><span class="material-symbols-outlined text-base text-primary">check_circle</span> Pricing &amp; Metrics</span>
+<span class="font-mono text-outline font-semibold">BBMP PID #01041902</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="flex items-center gap-2 text-on-surface"><span class="material-symbols-outlined text-base text-primary">check_circle</span> High-Res Photography</span>
+<span class="font-mono text-outline font-semibold">BBMP PID #01041902</span>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<span class="flex items-center gap-2 text-on-surface-variant"><span class="material-symbols-outlined text-base text-outline">radio_button_unchecked</span> Matterport 3D Scan</span>
+<span class="font-mono text-tertiary font-semibold">BBMP PID #01041902</span>
+</div>
+</div>
+</div>
+<!-- Verified Parcel Map Card -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between"><span class="font-label-caps text-label-caps uppercase text-on-surface-variant">BBMP GIS Cadastral Map — Ward 112 (Indiranagar), Bengaluru</span><span class="font-mono text-xs text-outline">BBMP GIS Cadastral #01041902 • PID: 112-W0142-18</span></div>
+<!-- Static Map Hook with data-location -->
+<div class="w-full h-44 rounded-2xl bg-surface-container overflow-hidden relative shadow-inner" data-location="742 Palm Grove, Indiranagar, Bengaluru, KA 560038">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Satellite cadastral map imagery showing precise property lot boundary polygon highlighted in violet overlay in South Austin neighborhood" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAdLmq1MBxiANAWqUSTIFsT5HfPha46TvqW_nSvL9jrG792vP492Fb82SoBDA3pcoSMgQVM6kwWYtkl2nZMHU2XNYoXTrOJxG5mobfm9LfGoSiP3ebkBoCYBTCXqkg-n2y9Ff9UVM2yssF9NOzH0JToJTjN0tbXHTmdi8cNhHxNosPwIlzlfFBim7DeVv62qiWptO78Ye6RiCRxhVh6W3wM5b5yTfY_SI9d0R9RWVE')"></div>
+<div class="absolute inset-0 bg-primary/5 pointer-events-none"></div>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full font-label-caps text-label-caps text-on-surface shadow-sm">Survey Plot: 0.24 Acres (10,454 sqft) • Indiranagar, Bengaluru 560038</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<!-- Visual Overlay / Side Modal: "Ready to Publish?" Modal Dialog Preview -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300" id="publish-modal">
+<div class="bg-surface-container-lowest rounded-3xl max-w-lg w-full p-8 shadow-xl transform scale-95 transition-transform duration-300 relative">
+<!-- Close icon -->
+<button class="absolute top-5 right-5 w-8 h-8 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface-variant flex items-center justify-center transition-colors" onclick="closePublishModal()" type="button">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+<div class="flex flex-col items-center text-center">
+<!-- Big Checkmark Badge -->
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center text-primary mb-4 shadow-md">
+<span class="material-symbols-outlined text-3xl font-bold">check_circle</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">Ready to Publish Live?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-sm">
+          Your listing will immediately be visible to <span class="font-semibold text-primary">45,000+ active buyers</span> across the regional MLS network and syndication portals.
+        </p>
+<!-- Summary Snippet Card -->
+<div class="w-full bg-surface-container-low rounded-2xl p-4 my-6 text-left flex items-center gap-4">
+<div class="w-16 h-16 rounded-xl overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Compact thumbnail view of luxury modern architectural home with cedar accents and ambient evening lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0N0z4dz36Ma65LBAlOm7wA_vd-pyj4bNXrqBvDlPnpEWyaKwYOLKrPiPaUVuBwv-1MzITFxSHyMhEzqOD7-x0XHZoyzZydgDQ7b0_EYt9o7_EA3YnDVv_88FJwom5dybyvd3CDR6PSvI-ZDJ4smw0F1omE8hMv9iHqoO5eQQbGg14LNWhaBcsCYxBpVgOw91m9wufadTWjM8xDYagrzjKSCXI-535SaVaPBWOUZs">
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">₹4.50 Cr</span>
+<span class="font-label-caps text-label-caps uppercase bg-surface-container-highest px-2 py-0.5 rounded-full text-on-surface-variant">Single Family</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface truncate mt-0.5">742 Evergreen Terrace</p>
+<p class="font-body-sm text-body-sm text-outline truncate">4 Beds • 3.5 Baths • 2,850 sqft</p>
+</div>
+</div>
+<!-- Disclaimers / Status indicators -->
+<div class="flex items-center gap-2 text-left w-full mb-6 p-3 rounded-xl bg-surface-container text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-xl shrink-0">gavel</span>
+<p class="font-body-sm text-body-sm leading-snug">MLS syndication agreements and equal housing opportunity guidelines will be applied upon submission.</p>
+</div>
+<!-- Modal Action Buttons -->
+<div class="flex flex-col sm:flex-row items-center gap-3 w-full">
+<button class="w-full sm:flex-1 py-3 px-5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors" onclick="closePublishModal()" type="button">
+            Back to Editing
+          </button>
+<a class="w-full sm:flex-1 py-3 px-5 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container shadow-md transition-all text-center flex items-center justify-center gap-2" data-path="my-listings" href="#">
+            Confirm &amp; Publish Live
+            <span class="material-symbols-outlined text-base">check</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Notification Toast (Hidden by default) -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 flex items-center gap-3 bg-inverse-surface text-inverse-on-surface px-5 py-3 rounded-2xl shadow-xl" id="draft-toast">
+<span class="material-symbols-outlined text-secondary-fixed">bookmark_check</span>
+<span class="font-label-md text-label-md">Listing draft saved successfully</span>
+</div>
+<!-- Micro-interaction Script -->
+<script>
+    function selectListingType(type) {
+      const saleBtn = document.getElementById('tab-sale');
+      const rentBtn = document.getElementById('tab-rent');
+      if (type === 'sale') {
+        saleBtn.className = "px-5 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all";
+        rentBtn.className = "px-5 py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all";
+        document.getElementById('listing-price').value = "789,000";
+        document.getElementById('preview-price').innerText = "$789,000";
+      } else {
+        rentBtn.className = "px-5 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all";
+        saleBtn.className = "px-5 py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all";
+        document.getElementById('listing-price').value = "3,950 / mo";
+        document.getElementById('preview-price').innerText = "$3,950 / mo";
+      }
+    }
+
+    function updateCharCount(el) {
+      const counter = document.getElementById('char-counter');
+      counter.innerText = el.value.length + " / 2,000 characters";
+    }
+
+    function showPublishModal() {
+      const modal = document.getElementById('publish-modal');
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      modal.querySelector('.transform').classList.remove('scale-95');
+      modal.querySelector('.transform').classList.add('scale-100');
+    }
+
+    function closePublishModal() {
+      const modal = document.getElementById('publish-modal');
+      modal.classList.add('opacity-0', 'pointer-events-none');
+      modal.querySelector('.transform').classList.add('scale-95');
+      modal.querySelector('.transform').classList.remove('scale-100');
+    }
+
+    function notifyDraftSaved() {
+      const toast = document.getElementById('draft-toast');
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 3000);
+    }
+  </script>
+</div></main><footer class="w-full bg-inverse-surface text-inverse-on-surface pt-16 pb-12"><div class="w-full px-8 max-w-7xl mx-auto"><div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-12 border-b border-outline-variant/20"><div class="space-y-4"><p class="font-body-sm text-body-sm text-surface-variant leading-relaxed">The premier architectural marketplace connecting discerning homebuyers, property investors, and top-tier real estate professionals worldwide.</p></div><div><h4 class="font-label-caps text-label-caps uppercase text-surface-variant mb-4">Properties</h4><ul class="space-y-2.5"><li data-path="for-sale"><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="for-sale" href="#">For Sale</a></li><li data-path="for-rent"><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="for-rent" href="#">For Rent</a></li><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="post-ad" href="#">Post Your Ad</a></li><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="my-listings" href="#">Featured Listings</a></li></ul></div><div><h4 class="font-label-caps text-label-caps uppercase text-surface-variant mb-4">Company</h4><ul class="space-y-2.5"><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="terms-and-privacy" href="#">Terms of Service</a></li><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="terms-and-privacy" href="#">Privacy Policy</a></li><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="contact" href="#">Contact</a></li><li><a class="font-body-md text-body-md text-surface-container-low hover:text-surface-container-lowest transition-colors" data-path="for-sale" href="#">Market Insights</a></li></ul></div><div><h4 class="font-label-caps text-label-caps uppercase text-surface-variant mb-4">Disclaimers</h4><p class="font-body-sm text-body-sm text-surface-variant leading-relaxed">Equal Housing Opportunity. All information provided is deemed reliable but is not guaranteed and should be independently verified. Property details and pricing subject to change without notice.</p></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4"><p class="font-body-sm text-body-sm text-surface-variant">© 2025 RealEstate Inc. All rights reserved.</p><div class="flex items-center gap-6"><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="terms-and-privacy" href="#">Terms</a><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="terms-and-privacy" href="#">Privacy</a><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-container-lowest transition-colors" data-path="contact" href="#">Contact Us</a></div></div></div></footer>
+
+
+
+
+
+</body></html>

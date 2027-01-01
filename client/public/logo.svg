@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60">
+  <defs>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7F57F1" />
+      <stop offset="100%" stop-color="#5B21B6" />
+    </linearGradient>
+  </defs>
+  <!-- Modern Building & Roof Icon -->
+  <g transform="translate(10, 8)">
+    <rect x="0" y="0" width="44" height="44" rx="10" fill="url(#primaryGrad)" />
+    <path d="M12 28 L22 18 L32 28 V36 H12 Z" fill="#ffffff" />
+    <rect x="18" y="27" width="8" height="9" rx="1" fill="#7F57F1" />
+  </g>
+  <!-- Text Brand -->
+  <text x="64" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#1e293b">
+    Real<tspan fill="#7F57F1">Estate</tspan>
+  </text>
+</svg>
